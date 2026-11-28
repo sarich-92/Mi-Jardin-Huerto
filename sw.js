@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mi-jardin-shell-v3-20261128';
+const CACHE_NAME = 'mi-jardin-shell-v4-20261128';
 const BASE = self.registration.scope;
 const SHELL = [
   new URL('./', BASE).href,
