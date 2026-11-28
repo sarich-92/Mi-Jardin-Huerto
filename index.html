@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="./icon-180.png" />
   <link rel="manifest" href="./manifest.json" />
   <title>Mi Jardín & Huerto — Gestión Botánica y Siembra</title>
-  <!-- Tailwind CSS --> 
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Fraunces (editorial botánico) + Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -55,55 +55,8 @@
     };
   </script>
   <style>
-    
-/* Adaptación a móviles */
-html {
-  width: 100%;
-  overflow-x: hidden;
-}
-
-body {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: hidden;
-  padding-bottom: env(safe-area-inset-bottom);
-}
-
-header {
-  padding-top: env(safe-area-inset-top);
-}
-
-/* Evita que los elementos flexibles desborden la pantalla */
-main,
-main > section,
-main > div {
-  min-width: 0;
-  max-width: 100%;
-}
-
-button,
-input,
-select,
-textarea {
-  max-width: 100%;
-}
-
-button {
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
-}
-
-/* Evita que las tarjetas y textos largos rompan la distribución */
-article,
-.card {
-  min-width: 0;
-  overflow-wrap: break-word;
-}
-
-img {
-  max-width: 100%;
-}
-
+    body { padding-bottom: env(safe-area-inset-bottom); }
+    header { padding-top: env(safe-area-inset-top); }
   </style>
 </head>
 <body class="bg-cream-50 text-stone-800 font-sans antialiased min-h-screen flex flex-col selection:bg-sage-200 selection:text-sage-800">
@@ -560,6 +513,135 @@ img {
 
 </div>
 
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Iluminación</label>
+      <select id="env-light" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No lo sé</option>
+        <option value="Sol directo">Sol directo</option>
+        <option value="Indirecta brillante">Indirecta brillante</option>
+        <option value="Luz media">Luz media</option>
+        <option value="Poca luz">Poca luz</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Horas aproximadas de luz al día</label>
+      <input id="env-light-hours" type="number" min="0" max="24" placeholder="Ej. 6"
+        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Humedad ambiental</label>
+      <select id="env-humidity" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No lo sé</option>
+        <option value="Baja">Baja</option>
+        <option value="Media">Media</option>
+        <option value="Alta">Alta</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Temperatura habitual (°C)</label>
+      <input id="env-temperature" type="number" step="0.5" placeholder="Ej. 22"
+        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Ubicación</label>
+      <select id="env-location" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No lo sé</option>
+        <option value="Interior">Interior</option>
+        <option value="Exterior">Exterior</option>
+        <option value="Invernadero">Invernadero</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Orientación de ventana</label>
+      <select id="env-orientation" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No aplicable / No lo sé</option>
+        <option value="Norte">Norte</option>
+        <option value="Sur">Sur</option>
+        <option value="Este">Este</option>
+        <option value="Oeste">Oeste</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Distancia aproximada a la ventana</label>
+      <input id="env-window-distance" type="text" placeholder="Ej. 1 metro"
+        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Exposición ambiental</label>
+      <select id="env-exposure" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No lo sé</option>
+        <option value="Sin exposición especial">Sin exposición especial</option>
+        <option value="Calefacción">Calefacción</option>
+        <option value="Aire acondicionado">Aire acondicionado</option>
+        <option value="Corrientes de aire">Corrientes de aire</option>
+        <option value="Varias de las anteriores">Varias de las anteriores</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Tamaño de maceta</label>
+      <input id="env-pot-size" type="text" placeholder="Ej. 20 cm de diámetro"
+        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Drenaje de la maceta</label>
+      <select id="env-drainage" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No lo sé</option>
+        <option value="Sí, tiene agujeros">Sí, tiene agujeros</option>
+        <option value="No tiene agujeros">No tiene agujeros</option>
+        <option value="Tiene depósito de autorriego">Tiene depósito de autorriego</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Fecha del último trasplante</label>
+      <input id="env-last-repot" type="date"
+        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Tipo de agua</label>
+      <select id="env-water-type" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No lo sé</option>
+        <option value="Agua del grifo">Agua del grifo</option>
+        <option value="Agua filtrada">Agua filtrada</option>
+        <option value="Agua de lluvia">Agua de lluvia</option>
+        <option value="Agua destilada">Agua destilada</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="block text-xs font-semibold text-stone-600 mb-1">Estado de desarrollo</label>
+      <select id="env-growth-stage" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
+        <option value="">No lo sé</option>
+        <option value="Crecimiento">Crecimiento</option>
+        <option value="Floración">Floración</option>
+        <option value="Reposo">Reposo</option>
+      </select>
+    </div>
+  </div>
+
+  <div>
+    <label class="block text-xs font-semibold text-stone-600 mb-1">Cambios de ubicación</label>
+    <textarea id="env-location-changes" rows="2" placeholder="Ej. En verano la muevo a una zona más fresca..."
+      class="w-full rounded-xl border border-cream-300 p-2.5 text-sm"></textarea>
+  </div>
+
+  <div>
+    <label class="block text-xs font-semibold text-stone-600 mb-1">Abonados y otros tratamientos</label>
+    <textarea id="env-treatments" rows="2" placeholder="Ej. Abono líquido cada 30 días, tratamiento contra cochinilla..."
+      class="w-full rounded-xl border border-cream-300 p-2.5 text-sm"></textarea>
+  </div>
+</div>
 <!-- FIN DATOS DEL ENTORNO -->
 
         <div class="flex items-center justify-end gap-3 pt-3 border-t border-cream-200">
@@ -1289,7 +1371,7 @@ img {
           <article class="bg-white rounded-3xl border border-cream-200 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
             <!-- Cabecera visual con foto -->
             <div class="relative h-52 bg-cream-100 overflow-hidden group">
-              <img src="${photoSrc}" alt="${escapeHtml(plant.nickname)}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <img src="${photoSrc}" alt="${escapeHtml(plant.nickname)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent"></div>
 
               <!-- Indicador de estado de riego -->
@@ -1379,7 +1461,7 @@ img {
     // Confirmación inline segura sin usar confirm()
     let pendingDeleteId = null;
     function requestDeletePlant(plantId) {
-      const plant = plants.find(p => String(p.id) === String(plantId));
+      const plant = plants.find(p => p.id === plantId);
       if (!plant) return;
 
       if (pendingDeleteId === plantId) {
@@ -1454,7 +1536,6 @@ img {
       document.getElementById('plant-frequency').value = 7;
       document.getElementById('plant-last-watered').value = new Date().toISOString().split('T')[0];
       document.getElementById('plant-notes').value = '';
-      ['plant-light','plant-light-hours','plant-humidity','plant-temperature','plant-location','plant-orientation','plant-window-distance','plant-pot-size','plant-drainage','plant-last-repot','plant-water-type','plant-growth-stage','plant-air-exposure','plant-treatments','plant-environment-notes'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
       document.getElementById('species-quick-hint').classList.add('hidden');
 
       currentUploadedPhoto = getBotanicalFallbackSVG('Nueva Planta');
@@ -1495,9 +1576,6 @@ document.getElementById('plant-drainage').value = env.drainage || '';
 document.getElementById('plant-last-repot').value = env.lastRepot || '';
 document.getElementById('plant-water-type').value = env.waterType || '';
 document.getElementById('plant-growth-stage').value = env.growthStage || '';
-document.getElementById('plant-air-exposure').value = env.airExposure || '';
-document.getElementById('plant-treatments').value = env.treatments || '';
-document.getElementById('plant-environment-notes').value = env.environmentNotes || '';
       onSpeciesInputChange();
       document.getElementById('plant-modal').classList.remove('hidden');
     }
@@ -1624,37 +1702,22 @@ document.getElementById('plant-environment-notes').value = env.environmentNotes 
     // =========================================================================
     // 9. MODAL HISTORIAL DE RIEGOS
     // =========================================================================
-    
-function openHistoryModal(plantId) {
-  const plant = plants.find(p => String(p.id) === String(plantId));
-  if (!plant) return;
+    function openHistoryModal(plantId) {
+      activeHistoryPlantId = plantId;
+      const plant = plants.find(p => p.id === plantId);
+      if (!plant) return;
 
-  activeHistoryPlantId = plantId;
+      document.getElementById('history-modal-title').textContent = `Riegos de ${plant.nickname}`;
+      document.getElementById('history-modal-subtitle').textContent = `${plant.species} · Frecuencia cada ${plant.frequency} días`;
 
-  document.getElementById('history-modal-title').textContent =
-    `Riegos de ${plant.nickname}`;
+      // Prellenar input con fecha y hora actual local
+      const now = new Date();
+      now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+      document.getElementById('manual-water-datetime').value = now.toISOString().slice(0, 16);
 
-  document.getElementById('history-modal-subtitle').textContent =
-    `${plant.species} · Frecuencia cada ${plant.frequency} días`;
-
-  const now = new Date();
-  now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
-
-  document.getElementById('manual-water-datetime').value =
-    now.toISOString().slice(0, 16);
-
-  // Abrir primero la ventana
-  document.getElementById('history-modal').classList.remove('hidden');
-
-  // Cargar el contenido después
-  try {
-    renderHistoryList();
-  } catch (error) {
-    console.error('Error al cargar historial:', error);
-    document.getElementById('history-list').innerHTML =
-      '<p class="text-center text-rose-600 py-6">Error al cargar el historial.</p>';
-  }
-}
+      renderHistoryList();
+      document.getElementById('history-modal').classList.remove('hidden');
+    }
 
     function closeHistoryModal() {
       document.getElementById('history-modal').classList.add('hidden');
@@ -1662,7 +1725,7 @@ function openHistoryModal(plantId) {
     }
 
     function renderHistoryList() {
-      const plant = plants.find(p => String(p.id) === String(activeHistoryPlantId));
+      const plant = plants.find(p => p.id === activeHistoryPlantId);
       const listEl = document.getElementById('history-list');
       if (!plant) return;
 
@@ -1748,12 +1811,12 @@ function openHistoryModal(plantId) {
       reader.onload = () => {
         const img = new Image();
         img.onload = () => {
-          const max = 1024; let w = img.width, h = img.height;
+          const max = 1200; let w = img.width, h = img.height;
           if (w > h && w > max) { h = Math.round(h * max / w); w = max; }
           else if (h > max) { w = Math.round(w * max / h); h = max; }
           const canvas = document.createElement('canvas'); canvas.width = w; canvas.height = h;
           canvas.getContext('2d').drawImage(img, 0, 0, w, h);
-          currentDiagnosisPhoto = canvas.toDataURL('image/jpeg', 0.78);
+          currentDiagnosisPhoto = canvas.toDataURL('image/jpeg', 0.82);
           document.getElementById('diagnosis-photo-status').textContent = `Foto seleccionada (${w} × ${h}). Pulsa «Analizar foto».`;
           document.getElementById('plant-diagnosis-result').classList.add('hidden');
         };
@@ -1790,107 +1853,46 @@ function openHistoryModal(plantId) {
       } finally { btn.disabled = false; btn.innerHTML = original; }
     }
 
-    
-function openCareModal(plantId) {
-  const plant = plants.find(p => String(p.id) === String(plantId));
-  if (!plant) {
-    console.error('No se encuentra la planta:', plantId);
-    return;
-  }
+    function openCareModal(plantId) {
+      const plant = plants.find(p => p.id === plantId);
+      if (!plant) return;
+      activeCarePlant = plant;
+      currentDiagnosisPhoto = null;
+      const diagnosisStatus = document.getElementById('diagnosis-photo-status');
+      if (diagnosisStatus) diagnosisStatus.textContent = plant.photo && plant.photo.startsWith('data:image/') ? 'Se utilizará la foto guardada en la ficha; puedes elegir otra.' : 'Todavía no hay foto guardada. Elige o haz una foto.';
+      const diagnosisResult = document.getElementById('plant-diagnosis-result');
+      if (diagnosisResult) diagnosisResult.classList.add('hidden');
+      const diagnosisInput = document.getElementById('plant-diagnosis-photo');
+      if (diagnosisInput) diagnosisInput.value = '';
 
-  activeCarePlant = plant;
-  currentDiagnosisPhoto = null;
+      document.getElementById('care-modal-title').textContent = `Cuidados para ${plant.nickname}`;
+      document.getElementById('care-modal-subtitle').textContent = `Especie indicada: ${plant.species}`;
 
-  const modal = document.getElementById('care-modal');
-  const bodyEl = document.getElementById('care-modal-body');
-  const badgeEl = document.getElementById('care-modal-badge');
+      const dbMatch = findSpeciesInDB(plant.species);
+      const bodyEl = document.getElementById('care-modal-body');
+      const badgeEl = document.getElementById('care-modal-badge');
 
-  // Abrir la ventana inmediatamente
-  modal.classList.remove('hidden');
+      if (dbMatch) {
+        badgeEl.textContent = 'Ficha Botánica Verificada';
+        bodyEl.innerHTML = renderCareCardsHTML(dbMatch);
+      } else {
+        badgeEl.textContent = 'Consulta Botánica Inteligente';
+        bodyEl.innerHTML = `
+          <div class="bg-cream-50 rounded-2xl p-5 border border-cream-200 text-center space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center mx-auto text-xl">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h4 class="font-serif text-lg font-bold text-stone-800">Generando guía específica para "${escapeHtml(plant.species)}"</h4>
+            <p class="text-xs text-stone-600 max-w-md mx-auto">Esta especie no está en la lista básica predefinida. Estamos consultando a nuestro asistente botánico IA para darte parámetros exactos de luz, riego y sustrato...</p>
+          </div>
+        `;
+        document.getElementById('care-modal').classList.remove('hidden');
+        generateAICareForCurrentPlant();
+        return;
+      }
 
-  document.getElementById('care-modal-title').textContent =
-    `Cuidados para ${plant.nickname || plant.species || 'tu planta'}`;
-
-  document.getElementById('care-modal-subtitle').textContent =
-    `Especie indicada: ${plant.species || 'No especificada'}`;
-
-  const diagnosisStatus = document.getElementById('diagnosis-photo-status');
-  if (diagnosisStatus) {
-    diagnosisStatus.textContent =
-      plant.photo && plant.photo.startsWith('data:image/')
-        ? 'Se utilizará la foto guardada en la ficha; puedes elegir otra.'
-        : 'Todavía no hay foto guardada. Elige o haz una foto.';
-  }
-
-  const diagnosisResult = document.getElementById('plant-diagnosis-result');
-  if (diagnosisResult) diagnosisResult.classList.add('hidden');
-
-  const diagnosisInput = document.getElementById('plant-diagnosis-photo');
-  if (diagnosisInput) diagnosisInput.value = '';
-
-  const aiButton = document.getElementById('btn-ask-ai-care');
-  if (aiButton) {
-    aiButton.disabled = false;
-    aiButton.innerHTML =
-      '<i class="fa-solid fa-wand-magic-sparkles"></i><span>Actualizar / Consultar con IA</span>';
-  }
-
-  // Mostrar contenido provisional para que la ventana nunca quede vacía
-  bodyEl.innerHTML =
-    '<p class="text-sm text-stone-600">Preparando los cuidados de tu planta...</p>';
-
-  badgeEl.textContent = 'Guía botánica';
-
-  // El historial no debe impedir la apertura
-  try {
-    renderPlantActivityHistory(plant);
-  } catch (error) {
-    console.error('Error al mostrar actividad de la planta:', error);
-  }
-
-  // Preparar la guía de cuidados
-  try {
-    const dbMatch = findSpeciesInDB(plant.species || '');
-    const contextHash = getCareContextHash(plant);
-    const cached = !!plant.aiCareGuide;
-
-    const cacheFresh =
-      cached &&
-      plant.aiCareContextHash === contextHash &&
-      Date.now() - (plant.aiCareUpdatedAt || 0) < 30 * 86400000;
-
-    if (cached) {
-      badgeEl.textContent = cacheFresh
-        ? 'Guía personalizada · Guardada'
-        : 'Guía guardada · Pendiente de actualizar';
-
-      bodyEl.innerHTML = renderAICareHTML(plant.aiCareGuide);
-
-      if (!cacheFresh) generateAICareForCurrentPlant(false, true);
-
-    } else if (dbMatch) {
-      badgeEl.textContent = 'Ficha botánica · Personalizando';
-      bodyEl.innerHTML = renderCareCardsHTML(dbMatch);
-      generateAICareForCurrentPlant(false, true);
-
-    } else {
-      badgeEl.textContent = 'Consulta botánica inteligente';
-
-      bodyEl.innerHTML =
-        '<p class="text-sm text-stone-600">Preparando una guía personalizada para esta planta...</p>';
-
-      generateAICareForCurrentPlant(false, false);
+      document.getElementById('care-modal').classList.remove('hidden');
     }
-
-  } catch (error) {
-    console.error('Error al preparar los cuidados:', error);
-
-    bodyEl.innerHTML =
-      '<p class="text-sm text-rose-700">No se han podido preparar los cuidados. Cierra la ventana y vuelve a intentarlo.</p>';
-
-    badgeEl.textContent = 'Error al cargar la guía';
-  }
-}
 
     function renderCareCardsHTML(info) {
       return `
@@ -1934,82 +1936,46 @@ function openCareModal(plantId) {
       `;
     }
 
-    function getPlantEnvironmentText(plant) {
-      const e = plant.environment || {};
-      const fields = [
-        ['Iluminación', e.light], ['Horas de luz al día', e.lightHours ? `${e.lightHours} horas` : ''],
-        ['Humedad ambiental', e.humidity], ['Temperatura habitual', e.temperature ? `${e.temperature} °C` : ''],
-        ['Ubicación', e.location], ['Orientación de ventana', e.orientation],
-        ['Distancia a ventana', e.windowDistance], ['Tamaño de maceta', e.potSize],
-        ['Drenaje', e.drainage], ['Último trasplante', e.lastRepot], ['Tipo de agua', e.waterType],
-        ['Estado de desarrollo', e.growthStage], ['Calefacción/aire acondicionado/corrientes', e.airExposure],
-        ['Abonados y tratamientos', e.treatments], ['Cambios de ubicación y observaciones', e.environmentNotes]
-      ];
-      const filled = fields.filter(([, value]) => value !== undefined && value !== null && String(value).trim() !== '');
-      return filled.length ? filled.map(([label, value]) => `- ${label}: ${value}`).join('\n') : 'No se han indicado todavía condiciones ambientales. No presupongas valores; ofrece recomendaciones generales y señala qué datos ayudarían a afinarlas.';
-    }
-
-    function getCareContextHash(plant) {
-      return JSON.stringify({
-        species: plant.species || '', notes: plant.notes || '', frequency: plant.frequency || null,
-        environment: plant.environment || {}
-      });
-    }
-
-    function renderAICareHTML(html) {
-      return `<div class="bg-cream-50 border border-cream-200 rounded-2xl p-4 sm:p-5 text-xs sm:text-sm text-stone-700 leading-relaxed space-y-3">${String(html || '').replace(/```html|```/g, '')}</div>`;
-    }
-
-    async function generateAICareForCurrentPlant(forceRefresh = true, background = false) {
+    async function generateAICareForCurrentPlant() {
       if (!activeCarePlant) return;
-      const plant = activeCarePlant;
       const bodyEl = document.getElementById('care-modal-body');
       const btn = document.getElementById('btn-ask-ai-care');
-      const badge = document.getElementById('care-modal-badge');
-      const contextHash = getCareContextHash(plant);
-      const hasCachedGuide = !!plant.aiCareGuide;
 
-      if (!background && !forceRefresh && hasCachedGuide && plant.aiCareContextHash === contextHash && Date.now() - (plant.aiCareUpdatedAt || 0) < 30 * 86400000) return;
+      btn.disabled = true;
+      btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Consultando botánico IA...</span>`;
 
-      if (!background) {
-        btn.disabled = true;
-        btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>Actualizando cuidados...</span>';
-        if (!hasCachedGuide) {
-          bodyEl.innerHTML = `<div class="bg-sage-50 border border-sage-200 rounded-2xl p-6 text-center space-y-2"><i class="fa-solid fa-seedling fa-bounce text-2xl text-sage-600"></i><p class="text-sm font-semibold text-sage-800">Preparando cuidados personalizados para ${escapeHtml(plant.species)}...</p><p class="text-xs text-stone-500">Estamos teniendo en cuenta las condiciones reales de cultivo que has guardado.</p></div>`;
-        }
-      }
+      bodyEl.innerHTML = `
+        <div class="bg-sage-50 border border-sage-200 rounded-2xl p-6 text-center space-y-2">
+          <i class="fa-solid fa-seedling fa-bounce text-2xl text-sage-600"></i>
+          <p class="text-sm font-semibold text-sage-800">Analizando necesidades de ${escapeHtml(activeCarePlant.species)}...</p>
+          <p class="text-xs text-stone-500">Preparando recomendaciones de luz, riego, sustrato y prevención de plagas.</p>
+        </div>
+      `;
 
-      const systemPrompt = `Eres un botánico y horticultor experto. Responde en español claro y práctico, en HTML limpio usando solo <div>, <p>, <strong>, <ul>, <li>, <h4>. No uses Markdown ni bloques de código. Personaliza SIEMPRE las recomendaciones según los datos reales de entorno que se facilitan. Distingue los datos conocidos de los no indicados y no inventes mediciones. No recomiendes un calendario rígido de riego sin explicar que hay que comprobar la humedad real del sustrato. Incluye: 1) luz y ubicación adecuadas comparando lo actual con lo ideal, 2) riego adaptado a especie, estación, maceta, drenaje y agua, 3) humedad y temperatura, 4) maceta/trasplante y sustrato recomendado (puedes recomendar sustrato, pero no solicites al usuario que introduzca ese dato), 5) abonado y estado de desarrollo, 6) señales de alerta y consejo práctico. Si algún dato ambiental importante falta, indícalo brevemente al final.`;
-      const query = `Prepara una guía de cuidados PERSONALIZADA para esta planta.\nNombre: ${plant.nickname || 'Sin apodo'}\nEspecie: ${plant.species}\nFrecuencia de riego configurada: cada ${plant.frequency || 'no indicada'} días (es solo una referencia).\nNotas de la planta: ${plant.notes || 'No indicadas'}\nCONDICIONES AMBIENTALES Y DATOS REGISTRADOS:\n${getPlantEnvironmentText(plant)}\n\nAdapta las recomendaciones a esta situación concreta. Si detectas condiciones poco adecuadas, explica qué cambiar y por qué.`;
+      const systemPrompt = "Eres un maestro botánico y jardinero experto. Responde en español claro, práctico y bien estructurado en HTML limpio (usando solo etiquetas <div class='space-y-3'>, <p>, <strong>, <ul class='list-disc pl-5 space-y-1'>, <li>) sin bloques markdown ```. Incluye: 1) Luz ideal, 2) Riego exacto y frecuencia en días, 3) Humedad y temperatura, 4) Sustrato recomendado, 5) Consejo práctico clave y alertas comunes.";
+      const query = `Dame una guía completa y práctica de cuidados para la planta "${activeCarePlant.species}" (apodo: "${activeCarePlant.nickname}"). Notas actuales del usuario: "${activeCarePlant.notes || 'Ninguna'}".`;
 
       try {
         const htmlResponse = await callGeminiTextAPI(query, systemPrompt);
-        plant.aiCareGuide = String(htmlResponse).replace(/```html|```/g, '');
-        plant.aiCareUpdatedAt = Date.now();
-        plant.aiCareContextHash = contextHash;
-        savePlantsToStorage();
-        if (activeCarePlant && activeCarePlant.id === plant.id && !document.getElementById('care-modal').classList.contains('hidden')) {
-          badge.textContent = 'Guía personalizada · Guardada';
-          bodyEl.innerHTML = renderAICareHTML(plant.aiCareGuide);
-        }
+        document.getElementById('care-modal-badge').textContent = 'Guía Generada por IA';
+        bodyEl.innerHTML = `
+          <div class="bg-cream-50 border border-cream-200 rounded-2xl p-4 sm:p-5 text-xs sm:text-sm text-stone-700 leading-relaxed space-y-3">
+            ${htmlResponse.replace(/```html|```/g, '')}
+          </div>
+        `;
       } catch (err) {
-        if (!hasCachedGuide && !background) {
-          const dbMatch = findSpeciesInDB(plant.species);
-          if (dbMatch) bodyEl.innerHTML = renderCareCardsHTML(dbMatch);
-          else bodyEl.innerHTML = renderCareCardsHTML({
-            light: 'Busca luz indirecta brillante y adapta la exposición a la especie. Evita cambios bruscos.',
-            watering: `Comprueba la humedad del sustrato antes de regar. La frecuencia orientativa configurada es cada ${plant.frequency || 7} días.`,
-            humidity: 'Evita corrientes y fuentes directas de calor. Ajusta la humedad a las necesidades de la especie.',
-            substrate: 'Elige una mezcla adecuada a la especie y con drenaje suficiente.',
-            tips: `Revisa semanalmente el envés de las hojas de ${plant.species} para detectar plagas o cambios.`
-          });
-          showToast('No se pudo actualizar la guía IA. Se muestran cuidados de referencia.', 'error');
-        }
+        // Fallback inteligente local si no hay conexión o falla API
+        bodyEl.innerHTML = renderCareCardsHTML({
+          light: 'Luz indirecta brillante cerca de una ventana luminosa. Observa si sus hojas son gruesas (más sol) o finas (luz tamizada).',
+          watering: `Comprueba el sustrato introduciendo un dedo 3 cm: riega a fondo solo cuando notes esa capa seca (aprox. cada ${activeCarePlant.frequency} días).`,
+          humidity: 'Humedad ambiental media (45-60%). Evita corrientes de aire frío o calefacción directa.',
+          substrate: 'Sustrato universal aireado enriquecido con un 20% de perlita para evitar encharcamientos.',
+          tips: `Revisa el envés de las hojas de tu ${activeCarePlant.species} cada semana para detectar a tiempo cualquier plaga y gira la maceta para un crecimiento simétrico.`
+        });
+        showToast('Mostrando guía botánica general adaptada.', 'error');
       } finally {
-        if (!background) {
-          btn.disabled = false;
-          btn.innerHTML = '<i class="fa-solid fa-wand-magic-sparkles"></i><span>Actualizar / Consultar con IA</span>';
-        }
+        btn.disabled = false;
+        btn.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles"></i><span>Profundizar / Consultar con IA</span>`;
       }
     }
 
@@ -2278,7 +2244,7 @@ function openCareModal(plantId) {
       renderPlants();
       renderGerminationSteps();
       filterSeeds();
-      if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=20261128-2', { updateViaCache: 'none' }).catch(err => console.warn('SW:', err));
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(err => console.warn('SW:', err));
     });
   </script>
 </body>
