@@ -55,8 +55,55 @@
     };
   </script>
   <style>
-    body { padding-bottom: env(safe-area-inset-bottom); }
-    header { padding-top: env(safe-area-inset-top); }
+    
+/* Adaptación a móviles */
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+header {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Evita que los elementos flexibles desborden la pantalla */
+main,
+main > section,
+main > div {
+  min-width: 0;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Evita que las tarjetas y textos largos rompan la distribución */
+article,
+.card {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+img {
+  max-width: 100%;
+}
+
   </style>
 </head>
 <body class="bg-cream-50 text-stone-800 font-sans antialiased min-h-screen flex flex-col selection:bg-sage-200 selection:text-sage-800">
