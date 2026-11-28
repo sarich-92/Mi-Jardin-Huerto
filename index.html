@@ -365,10 +365,56 @@
           </div>
         </div>
 
+        <!-- Entorno y condiciones de la planta -->
+        <section class="rounded-2xl border border-sage-200 bg-sage-50/60 p-4 sm:p-5 space-y-4">
+          <div>
+            <h4 class="font-serif font-bold text-stone-800"><i class="fa-solid fa-house-sun text-sage-700 mr-1.5"></i>Entorno de mi planta</h4>
+            <p class="text-xs text-stone-600 mt-1">Cuéntanos dónde vive para adaptar los cuidados a sus condiciones reales. Puedes dejar cualquier dato sin completar.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">¿Dónde está?</label>
+              <select id="plant-environment-location" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">No lo sé / Sin indicar</option><option>Interior</option><option>Exterior</option><option>Invernadero</option></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">¿Qué tipo de luz recibe?</label>
+              <select id="plant-light-level" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">Sin indicar</option><option>Poca luz</option><option>Luz indirecta media</option><option>Mucha luz indirecta</option><option>Sol directo</option><option>Sol y sombra a lo largo del día</option></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Horas de sol directo al día</label>
+              <select id="plant-direct-sun" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">No recibe / No lo sé</option><option>Ninguna</option><option>Menos de 1 hora</option><option>1–2 horas</option><option>3–5 horas</option><option>Más de 5 horas</option></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Orientación de la ventana</label>
+              <select id="plant-window-orientation" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">No lo sé / No aplica</option><option>Norte</option><option>Sur</option><option>Este</option><option>Oeste</option></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Distancia a la ventana</label>
+              <select id="plant-window-distance" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">No lo sé / No aplica</option><option>En el alféizar o pegada al cristal</option><option>A menos de 1 metro</option><option>Entre 1 y 3 metros</option><option>A más de 3 metros</option></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">¿Cómo decides cuándo regar?</label>
+              <select id="plant-watering-check" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">Sin indicar</option><option>Compruebo la humedad de la tierra</option><option>Riego siguiendo un calendario</option><option>Cuando la planta muestra síntomas de sed</option><option>Una combinación de lo anterior</option></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">¿La maceta tiene agujeros de drenaje?</label>
+              <select id="plant-pot-drainage" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">No lo sé</option><option>Sí</option><option>No</option><option>Tiene cubremaceta y maceta interior</option></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 mb-1">Humedad ambiental</label>
+              <select id="plant-humidity" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">No lo sé</option><option>Ambiente seco</option><option>Humedad media</option><option>Ambiente húmedo</option></select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-stone-700 mb-1">¿Tiene calefacción, aire acondicionado o corrientes cerca?</label>
+              <select id="plant-air-exposure" class="w-full px-3 py-2.5 rounded-xl bg-white border border-cream-200 text-sm"><option value="">Sin indicar</option><option>No</option><option>Sí, calefacción</option><option>Sí, aire acondicionado</option><option>Sí, corrientes de aire</option><option>Varias de las anteriores</option></select>
+            </div>
+          </div>
+        </section>
+
         <!-- Notas personales -->
         <div>
-          <label class="block text-xs font-semibold text-stone-700 uppercase tracking-wider mb-1.5">Ubicación y Notas personales</label>
-          <textarea id="plant-notes" rows="2" placeholder="Ej. Junto a la ventana del salón, pulverizar hojas en verano..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"></textarea>
+          <label class="block text-xs font-semibold text-stone-700 uppercase tracking-wider mb-1.5">Otras notas sobre la ubicación o la planta</label>
+          <textarea id="plant-notes" rows="2" placeholder="Ej. Está junto a la ventana del salón, la cambié de maceta hace un mes..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"></textarea>
         </div>
 
         <div class="flex items-center justify-end gap-3 pt-3 border-t border-cream-200">
@@ -1255,6 +1301,31 @@
       }
     }
 
+    const PLANT_ENVIRONMENT_FIELDS = {
+      location: 'plant-environment-location',
+      lightLevel: 'plant-light-level',
+      directSun: 'plant-direct-sun',
+      windowOrientation: 'plant-window-orientation',
+      windowDistance: 'plant-window-distance',
+      wateringCheck: 'plant-watering-check',
+      potDrainage: 'plant-pot-drainage',
+      humidity: 'plant-humidity',
+      airExposure: 'plant-air-exposure'
+    };
+
+    function setPlantEnvironmentFields(environment = {}) {
+      Object.entries(PLANT_ENVIRONMENT_FIELDS).forEach(([key, elementId]) => {
+        const field = document.getElementById(elementId);
+        if (field) field.value = environment[key] || '';
+      });
+    }
+
+    function getPlantEnvironmentFromForm() {
+      return Object.fromEntries(Object.entries(PLANT_ENVIRONMENT_FIELDS).map(([key, elementId]) => [
+        key, document.getElementById(elementId)?.value || ''
+      ]));
+    }
+
     function openAddPlantModal() {
       document.getElementById('plant-modal-title').textContent = 'Añadir Nueva Planta';
       document.getElementById('edit-plant-id').value = '';
@@ -1263,6 +1334,7 @@
       document.getElementById('plant-frequency').value = 7;
       document.getElementById('plant-last-watered').value = new Date().toISOString().split('T')[0];
       document.getElementById('plant-notes').value = '';
+      setPlantEnvironmentFields();
       document.getElementById('species-quick-hint').classList.add('hidden');
 
       currentUploadedPhoto = getBotanicalFallbackSVG('Nueva Planta');
@@ -1286,6 +1358,7 @@
         : '';
 
       document.getElementById('plant-notes').value = plant.notes || '';
+      setPlantEnvironmentFields(plant.environment || {});
       currentUploadedPhoto = plant.photo || getBotanicalFallbackSVG(plant.species);
       document.getElementById('photo-preview').src = currentUploadedPhoto;
       onSpeciesInputChange();
@@ -1347,6 +1420,7 @@
       const frequency = Math.max(1, parseInt(document.getElementById('plant-frequency').value, 10) || 7);
       const lastWateredDateStr = document.getElementById('plant-last-watered').value;
       const notes = document.getElementById('plant-notes').value.trim();
+      const environment = getPlantEnvironmentFromForm();
 
       if (!nickname || !species) return;
 
@@ -1357,6 +1431,7 @@
           plants[idx].species = species;
           plants[idx].frequency = frequency;
           plants[idx].notes = notes;
+          plants[idx].environment = environment;
           plants[idx].photo = currentUploadedPhoto;
 
           if (lastWateredDateStr) {
@@ -1381,6 +1456,7 @@
           frequency,
           photo: currentUploadedPhoto || getBotanicalFallbackSVG(species),
           notes,
+          environment,
           wateringHistory: initialHistory
         };
         plants.unshift(newPlant);
@@ -1483,12 +1559,51 @@
     let currentDiagnosisPhoto = null;
 
     async function callPlantAI(payload) {
-      if (!PLANT_AI_ENDPOINT || PLANT_AI_ENDPOINT.includes("PEGA_AQUI")) throw new Error('Falta configurar la URL del servicio IA. Sigue README.txt.');
-      const response = await fetch(PLANT_AI_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
-      const data = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(data.error || `Error del servicio IA (${response.status})`);
-      if (!data.text) throw new Error('El servicio IA no ha devuelto contenido.');
-      return data.text;
+      if (!PLANT_AI_ENDPOINT || PLANT_AI_ENDPOINT.includes("PEGA_AQUI")) {
+        throw new Error('Falta configurar la URL del servicio IA. Sigue README.txt.');
+      }
+
+      // Evita que Safari en iPhone se quede mostrando «Consultando…» indefinidamente.
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 60000);
+
+      try {
+        let response;
+        try {
+          response = await fetch(PLANT_AI_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload),
+            signal: controller.signal,
+            cache: 'no-store',
+            credentials: 'omit'
+          });
+        } catch (networkError) {
+          if (networkError && networkError.name === 'AbortError') {
+            throw new Error('La IA no ha respondido en 60 segundos. Puede haber un problema temporal en el servicio. Inténtalo de nuevo; si se repite, habrá que revisar los registros de Cloudflare.');
+          }
+          throw new Error('No se ha podido conectar con el servicio de IA. Comprueba la conexión del iPhone y vuelve a intentarlo. Si ocurre también con Wi-Fi y datos móviles, revisaremos Cloudflare.');
+        }
+
+        const responseText = await response.text();
+        let data = {};
+        try { data = responseText ? JSON.parse(responseText) : {}; }
+        catch (_) {
+          throw new Error(response.ok
+            ? 'El servicio de IA ha devuelto una respuesta que la aplicación no puede interpretar.'
+            : `Error del servicio IA (${response.status}).`);
+        }
+
+        if (!response.ok) {
+          throw new Error(data.error || `Error del servicio IA (${response.status}).`);
+        }
+        if (typeof data.text !== 'string' || !data.text.trim()) {
+          throw new Error(data.error || 'El servicio de IA ha respondido, pero no ha devuelto contenido.');
+        }
+        return data.text;
+      } finally {
+        clearTimeout(timeoutId);
+      }
     }
 
     async function callGeminiTextAPI(userQuery, systemPrompt) {
@@ -1627,8 +1742,7 @@
       const bodyEl = document.getElementById('care-modal-body');
       const btn = document.getElementById('btn-ask-ai-care');
 
-      btn.disabled = true;
-      btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Consultando botánico IA...</span>`;
+      if (btn) { btn.disabled = true; btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Consultando botánico IA...</span>`; }
 
       bodyEl.innerHTML = `
         <div class="bg-sage-50 border border-sage-200 rounded-2xl p-6 text-center space-y-2">
@@ -1638,8 +1752,27 @@
         </div>
       `;
 
-      const systemPrompt = "Eres un maestro botánico y jardinero experto. Responde en español claro, práctico y bien estructurado en HTML limpio (usando solo etiquetas <div class='space-y-3'>, <p>, <strong>, <ul class='list-disc pl-5 space-y-1'>, <li>) sin bloques markdown ```. Incluye: 1) Luz ideal, 2) Riego exacto y frecuencia en días, 3) Humedad y temperatura, 4) Sustrato recomendado, 5) Consejo práctico clave y alertas comunes.";
-      const query = `Dame una guía completa y práctica de cuidados para la planta "${activeCarePlant.species}" (apodo: "${activeCarePlant.nickname}"). Notas actuales del usuario: "${activeCarePlant.notes || 'Ninguna'}".`;
+      const systemPrompt = "Eres un maestro botánico y jardinero experto. Responde en español claro, práctico y bien estructurado en HTML limpio (usando solo etiquetas <div class='space-y-3'>, <p>, <strong>, <ul class='list-disc pl-5 space-y-1'>, <li>) sin bloques markdown ```. Personaliza las recomendaciones usando las condiciones reales indicadas por el usuario. Distingue entre las necesidades ideales de la especie y los ajustes necesarios por su ubicación. No inventes datos que no se hayan indicado y señala cuándo falte información. No des una frecuencia rígida de riego sin explicar cómo comprobar la humedad del sustrato. Incluye: 1) Luz y ubicación concretas, 2) Riego adaptado a esas condiciones, 3) Humedad y temperatura, 4) Sustrato, maceta y drenaje, 5) Ajustes prácticos y señales de alerta.";
+      const environment = activeCarePlant.environment || {};
+      const environmentLabels = {
+        location: 'Ubicación', lightLevel: 'Tipo de luz', directSun: 'Horas de sol directo',
+        windowOrientation: 'Orientación de ventana', windowDistance: 'Distancia a ventana',
+        wateringCheck: 'Cómo decide cuándo regar', potDrainage: 'Drenaje de la maceta',
+        humidity: 'Humedad ambiental', airExposure: 'Calefacción, aire acondicionado o corrientes'
+      };
+      const environmentDetails = Object.entries(environmentLabels)
+        .filter(([key]) => environment[key])
+        .map(([key, label]) => `${label}: ${environment[key]}`)
+        .join('\n') || 'No se han indicado condiciones ambientales.';
+      const query = `Prepara una guía completa y práctica para la planta "${activeCarePlant.species}" (apodo: "${activeCarePlant.nickname}").
+
+CONDICIONES REALES INDICADAS POR EL USUARIO:
+${environmentDetails}
+
+Frecuencia de riego configurada en la aplicación: cada ${activeCarePlant.frequency || 'no indicado'} días (es solo el dato actual, no una pauta que debas aceptar sin valorar).
+Notas adicionales: ${activeCarePlant.notes || 'Ninguna'}.
+
+Adapta los cuidados a estas condiciones concretas. Si detectas que la ubicación o la luz no son adecuadas para la especie, explica cómo corregirlo de forma gradual.`;
 
       try {
         const htmlResponse = await callGeminiTextAPI(query, systemPrompt);
@@ -1660,8 +1793,7 @@
         });
         showToast('Mostrando guía botánica general adaptada.', 'error');
       } finally {
-        btn.disabled = false;
-        btn.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles"></i><span>Profundizar / Consultar con IA</span>`;
+        if (btn) { btn.disabled = false; btn.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles"></i><span>Profundizar / Consultar con IA</span>`; }
       }
     }
 
@@ -1855,9 +1987,13 @@
         `;
       } catch (err) {
         resultBox.innerHTML = `
-          <p class="text-xs sm:text-sm text-stone-700">
-            <strong>Consejo general para ${escapeHtml(plantQuery)}:</strong> Usa sustrato ligero de semillero previamente humedecido, entierra la semilla a una profundidad equivalente a 2 veces su grosor, mantén entre 20-24°C con humedad constante mediante pulverizador y trasplanta cuando desarrolle al menos 2 pares de hojas verdaderas.
-          </p>
+          <div class="rounded-xl border border-amber-200 bg-amber-50 p-3 space-y-2">
+            <p class="text-xs sm:text-sm text-amber-900"><strong>No se ha podido generar la guía con IA.</strong> ${escapeHtml(err.message || 'Error desconocido.')}</p>
+            <p class="text-xs sm:text-sm text-stone-700">
+              Como orientación provisional para ${escapeHtml(plantQuery)}: utiliza un sustrato ligero de semillero, previamente humedecido. La profundidad, temperatura y época de siembra dependen de la especie; no tomes esta pauta general como una guía específica.
+            </p>
+            <button onclick="askAIForSeed()" class="px-3 py-2 rounded-lg bg-sage-600 text-white text-xs font-semibold">Volver a intentarlo</button>
+          </div>
         `;
       } finally {
         btn.disabled = false;
