@@ -1624,22 +1624,37 @@ document.getElementById('plant-environment-notes').value = env.environmentNotes 
     // =========================================================================
     // 9. MODAL HISTORIAL DE RIEGOS
     // =========================================================================
-    function openHistoryModal(plantId) {
-      activeHistoryPlantId = plantId;
-      const plant = plants.find(p => p.id === plantId);
-      if (!plant) return;
+    
+function openHistoryModal(plantId) {
+  const plant = plants.find(p => p.id === plantId);
+  if (!plant) return;
 
-      document.getElementById('history-modal-title').textContent = `Riegos de ${plant.nickname}`;
-      document.getElementById('history-modal-subtitle').textContent = `${plant.species} · Frecuencia cada ${plant.frequency} días`;
+  activeHistoryPlantId = plantId;
 
-      // Prellenar input con fecha y hora actual local
-      const now = new Date();
-      now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
-      document.getElementById('manual-water-datetime').value = now.toISOString().slice(0, 16);
+  document.getElementById('history-modal-title').textContent =
+    `Riegos de ${plant.nickname}`;
 
-      renderHistoryList();
-      document.getElementById('history-modal').classList.remove('hidden');
-    }
+  document.getElementById('history-modal-subtitle').textContent =
+    `${plant.species} · Frecuencia cada ${plant.frequency} días`;
+
+  const now = new Date();
+  now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+
+  document.getElementById('manual-water-datetime').value =
+    now.toISOString().slice(0, 16);
+
+  // Abrir primero la ventana
+  document.getElementById('history-modal').classList.remove('hidden');
+
+  // Cargar el contenido después
+  try {
+    renderHistoryList();
+  } catch (error) {
+    console.error('Error al cargar historial:', error);
+    document.getElementById('history-list').innerHTML =
+      '<p class="text-center text-rose-600 py-6">Error al cargar el historial.</p>';
+  }
+}
 
     function closeHistoryModal() {
       document.getElementById('history-modal').classList.add('hidden');
