@@ -1,60 +1,12 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta
-	
-	
-		
-	
-	
-		Activar 10,00% cashback
-	
- charset="UTF-8" />
-  <meta
-	
-	
-		
-	
-	
-		Activar 10,00% cashback
-	
- name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta
-	
-	
-		
-	
-	
-		Activar 10,00% cashback
-	
- name="theme-color" content="#456950" />
-  <meta
-	
-	
-		
-	
-	
-		Activar 10,00% cashback
-	
- name="apple-mobile-web-app-capable" content="yes" />
-  <meta
-	
-	
-		
-	
-	
-		Activar 10,00% cashback
-	
- name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta
-	
-	
-		
-	
-	
-		Activar 10,00% cashback
-	
- name="apple-mobile-web-app-title" content="Mi Jardín" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#456950" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Mi Jardín" />
   <link rel="apple-touch-icon" href="./icon-180.png" />
   <link rel="manifest" href="./manifest.json" />
   <title>Mi Jardín & Huerto — Gestión Botánica y Siembra</title>
@@ -103,148 +55,70 @@
     };
   </script>
   <style>
-    /* Adaptación a móviles */
-    html {
-      width: 100%;
-      overflow-x: hidden;
-    }
+    
+/* Adaptación a móviles */
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
 
-    body {
-      width: 100%;
-      max-width: 100%;
-      overflow-x: hidden;
-      padding-bottom: env(safe-area-inset-bottom);
-    }
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding-bottom: env(safe-area-inset-bottom);
+}
 
-    header {
-      padding-top: env(safe-area-inset-top);
-    }
+header {
+  padding-top: env(safe-area-inset-top);
+}
 
-    /* Evita que los elementos flexibles desborden la pantalla */
-    main,
-    main > section,
-    main > div {
-      min-width: 0;
-      max-width: 100%;
-    }
+/* Evita que los elementos flexibles desborden la pantalla */
+main,
+main > section,
+main > div {
+  min-width: 0;
+  max-width: 100%;
+}
 
-    button,
-    input,
-    select,
-    textarea {
-      max-width: 100%;
-    }
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+}
 
-    button {
-      -webkit-tap-highlight-color: transparent;
-      touch-action: manipulation;
-    }
+button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
 
-    /* Evita que las tarjetas y textos largos rompan la distribución */
-    article,
-    .card {
-      min-width: 0;
-      overflow-wrap: break-word;
-    }
+/* Evita que las tarjetas y textos largos rompan la distribución */
+article,
+.card {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
 
-    img {
-      max-width: 100%;
-    }
+img {
+  max-width: 100%;
+}
+
   </style>
 </head>
-<body class="bg-cream-50 text-stone-800 font-sans antialiased min-h-screen flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col selection:bg-sage-200 selection:text-sage-800">
+<body class="bg-cream-50 text-stone-800 font-sans antialiased min-h-screen flex flex-col selection:bg-sage-200 selection:text-sage-800">
 
   <!-- Toast / Notificación flotante (reemplazo seguro de alert/confirm) -->
-  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
 
   <!-- Barra de navegación superior -->
   <header class="bg-white/90 backdrop-blur-md border-b border-cream-200 sticky top-0 z-30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row sm:items-center sm:justify-between py-3.5 gap-3">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-3.5 gap-3">
         <!-- Marca -->
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-between">
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-sage-600 text-white flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center shadow-sm">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-sage-600 text-white flex items-center justify-center shadow-sm">
               <i class="fa-solid fa-seedling text-lg"></i>
             </div>
             <div>
@@ -254,15 +128,7 @@
           </div>
 
           <!-- Botones rápidos de respaldo en móvil -->
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- sm:hidden items-center gap-1.5">
+          <div class="flex sm:hidden items-center gap-1.5">
             <button onclick="exportBackup()" title="Exportar JSON" class="p-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs transition">
               <i class="fa-solid fa-download"></i>
             </button>
@@ -274,114 +140,26 @@
         </div>
 
         <!-- Selector de Pestañas + Backup Desktop -->
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-between sm:justify-end gap-3">
-          <nav class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- bg-cream-100 p-1 rounded-2xl border border-cream-200 w-full sm:w-auto">
-            <button id="tab-btn-plants" onclick="switchTab('plants')" class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial px-4 py-2 rounded-xl text-sm font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2 bg-sage-600 text-white shadow-sm">
+        <div class="flex items-center justify-between sm:justify-end gap-3">
+          <nav class="flex bg-cream-100 p-1 rounded-2xl border border-cream-200 w-full sm:w-auto">
+            <button id="tab-btn-plants" onclick="switchTab('plants')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-600 text-white shadow-sm">
               <i class="fa-solid fa-leaf"></i>
               <span>Mis Plantas</span>
               <span id="plant-count-badge" class="ml-0.5 px-2 py-0.5 text-xs rounded-full bg-white/20 text-white">0</span>
             </button>
-            <button id="tab-btn-seeds" onclick="switchTab('seeds')" class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial px-4 py-2 rounded-xl text-sm font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2 text-stone-600 hover:text-sage-800">
+            <button id="tab-btn-seeds" onclick="switchTab('seeds')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-600 hover:text-sage-800">
               <i class="fa-solid fa-spa"></i>
               <span>Plantar desde Cero</span>
             </button>
           </nav>
 
           <!-- Botones Exportar/Importar JSON en Desktop -->
-          <div class="hidden sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2 border-l border-cream-200 pl-3">
-            <button onclick="exportBackup()" class="px-3 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs font-medium transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5" title="Descargar copia de seguridad JSON">
+          <div class="hidden sm:flex items-center gap-2 border-l border-cream-200 pl-3">
+            <button onclick="exportBackup()" class="px-3 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs font-medium transition flex items-center gap-1.5" title="Descargar copia de seguridad JSON">
               <i class="fa-solid fa-download text-sage-600"></i>
               <span>Exportar</span>
             </button>
-            <label class="px-3 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs font-medium transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5 cursor-pointer" title="Restaurar copia de seguridad JSON">
+            <label class="px-3 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs font-medium transition flex items-center gap-1.5 cursor-pointer" title="Restaurar copia de seguridad JSON">
               <i class="fa-solid fa-upload text-terracotta-500"></i>
               <span>Importar</span>
               <input type="file" accept=".json" onchange="importBackup(event)" class="hidden" />
@@ -393,15 +171,7 @@
   </header>
 
   <!-- Contenido Principal -->
-  <main class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
 
     <!-- ===================================================================== -->
     <!-- PESTAÑA 1: MIS PLANTAS                                                -->
@@ -411,121 +181,25 @@
       <!-- Panel de Resumen y Acciones -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
         <!-- Tarjeta Resumen de Estado -->
-        <div class="lg:col-span-8 bg-white rounded-3xl p-5 sm:p-6 border border-cream-200 shadow-sm flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row items-start sm:items-center justify-between gap-4">
+        <div class="lg:col-span-8 bg-white rounded-3xl p-5 sm:p-6 border border-cream-200 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div class="space-y-1">
-            <span class="inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sage-100 text-sage-700">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sage-100 text-sage-700">
               <i class="fa-solid fa-droplet"></i> Estado de hidratación
             </span>
             <h2 class="font-serif text-xl sm:text-2xl font-bold text-stone-800">Tu colección botánica</h2>
             <p id="garden-summary-text" class="text-sm text-stone-500">Cargando estado de tus plantas...</p>
           </div>
 
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--wrap gap-2 sm:gap-3 w-full sm:w-auto">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial bg-terracotta-50 border border-terracotta-100 rounded-2xl px-4 py-2.5 text-center">
+          <div class="flex flex-wrap gap-2 sm:gap-3 w-full sm:w-auto">
+            <div class="flex-1 sm:flex-initial bg-terracotta-50 border border-terracotta-100 rounded-2xl px-4 py-2.5 text-center">
               <div id="stat-urgent" class="text-xl font-bold text-terracotta-600">0</div>
               <div class="text-[11px] font-medium text-terracotta-600/80 uppercase tracking-wider">Sedientas</div>
             </div>
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial bg-amber-50 border border-amber-200/70 rounded-2xl px-4 py-2.5 text-center">
+            <div class="flex-1 sm:flex-initial bg-amber-50 border border-amber-200/70 rounded-2xl px-4 py-2.5 text-center">
               <div id="stat-soon" class="text-xl font-bold text-amber-700">0</div>
               <div class="text-[11px] font-medium text-amber-700/80 uppercase tracking-wider">Pronto</div>
             </div>
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial bg-sage-50 border border-sage-200/70 rounded-2xl px-4 py-2.5 text-center">
+            <div class="flex-1 sm:flex-initial bg-sage-50 border border-sage-200/70 rounded-2xl px-4 py-2.5 text-center">
               <div id="stat-ok" class="text-xl font-bold text-sage-700">0</div>
               <div class="text-[11px] font-medium text-sage-700/80 uppercase tracking-wider">Al día</div>
             </div>
@@ -533,36 +207,12 @@
         </div>
 
         <!-- Botón Añadir Nueva Planta -->
-        <div class="lg:col-span-4 bg-gradient-to-br from-sage-600 to-sage-700 rounded-3xl p-5 sm:p-6 text-white shadow-sm flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col justify-between">
+        <div class="lg:col-span-4 bg-gradient-to-br from-sage-600 to-sage-700 rounded-3xl p-5 sm:p-6 text-white shadow-sm flex flex-col justify-between">
           <div>
             <h3 class="font-serif text-lg font-bold">¿Nueva compañera verde?</h3>
             <p class="text-xs text-sage-100 mt-1">Sube su foto, registra su especie y obtén cuidados personalizados al instante.</p>
           </div>
-          <button onclick="openAddPlantModal()" class="mt-4 w-full py-3 px-4 rounded-2xl bg-white text-sage-800 hover:bg-cream-50 font-semibold text-sm shadow-sm transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2">
+          <button onclick="openAddPlantModal()" class="mt-4 w-full py-3 px-4 rounded-2xl bg-white text-sage-800 hover:bg-cream-50 font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2">
             <i class="fa-solid fa-plus text-terracotta-500"></i>
             <span>Añadir Nueva Planta</span>
           </button>
@@ -570,52 +220,12 @@
       </div>
 
       <!-- Barra de Filtros y Búsqueda -->
-      <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row gap-3 justify-between items-stretch sm:items-center bg-white p-3.5 rounded-2xl border border-cream-200 shadow-sm">
-        <div class="relative flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1">
+      <div class="flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center bg-white p-3.5 rounded-2xl border border-cream-200 shadow-sm">
+        <div class="relative flex-1">
           <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400 text-sm"></i>
           <input type="text" id="filter-search" oninput="renderPlants()" placeholder="Buscar por apodo, especie o nota..." class="w-full pl-10 pr-4 py-2 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:ring-2 focus:ring-sage-500" />
         </div>
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- gap-1.5 overflow-x-auto pb-1 sm:pb-0">
+        <div class="flex gap-1.5 overflow-x-auto pb-1 sm:pb-0">
           <button onclick="setStatusFilter('all')" id="filter-btn-all" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-sage-600 text-white whitespace-nowrap transition">Todas</button>
           <button onclick="setStatusFilter('urgent')" id="filter-btn-urgent" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-cream-100 text-stone-600 hover:bg-cream-200 whitespace-nowrap transition">Necesitan riego</button>
           <button onclick="setStatusFilter('soon')" id="filter-btn-soon" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-cream-100 text-stone-600 hover:bg-cream-200 whitespace-nowrap transition">Riego pronto</button>
@@ -637,15 +247,7 @@
       <!-- Hero de Siembra desde Cero -->
       <div class="bg-gradient-to-r from-sage-700 via-sage-600 to-terracotta-600 rounded-3xl p-6 sm:p-8 text-white shadow-md relative overflow-hidden">
         <div class="max-w-3xl relative z-10 space-y-3">
-          <span class="inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-white/15 backdrop-blur-sm">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-white/15 backdrop-blur-sm">
             <i class="fa-solid fa-seedling"></i> Academia de Germinación
           </span>
           <h2 class="font-serif text-2xl sm:text-4xl font-bold leading-tight">Cultiva tus propias plantas desde la semilla</h2>
@@ -658,31 +260,7 @@
 
       <!-- Guía Interactiva Paso a Paso (5 Pasos Universales) -->
       <div class="bg-white rounded-3xl p-6 border border-cream-200 shadow-sm space-y-5">
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row sm:items-center justify-between gap-2">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div>
             <h3 class="font-serif text-xl font-bold text-stone-800">Los 5 Pasos de Oro para Germinar con Éxito</h3>
             <p class="text-xs sm:text-sm text-stone-500">Haz clic en cada fase para ver los detalles prácticos antes de sembrar</p>
@@ -704,81 +282,17 @@
       <!-- Buscador de Fichas de Semillas + Consulta IA -->
       <div class="space-y-4">
         <div class="bg-white rounded-3xl p-5 sm:p-6 border border-cream-200 shadow-sm space-y-4">
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col md:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row md:items-center justify-between gap-4">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <h3 class="font-serif text-xl font-bold text-stone-800">Fichas de Cultivo desde Semilla</h3>
               <p class="text-xs sm:text-sm text-stone-500">Selecciona una ficha o escribe cualquier planta para generar su guía de germinación con IA</p>
             </div>
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row gap-2 w-full md:w-auto">
-              <div class="relative flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:w-72">
+            <div class="flex flex-col sm:flex-row gap-2 w-full md:w-auto">
+              <div class="relative flex-1 sm:w-72">
                 <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400 text-sm"></i>
                 <input type="text" id="seed-search-input" oninput="filterSeeds()" placeholder="Ej. Albahaca, Tomate, Cilantro..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:ring-2 focus:ring-sage-500" />
               </div>
-              <button onclick="askAIForSeed()" id="btn-ai-seed" class="px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-sm font-semibold shadow-sm transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2 whitespace-nowrap">
+              <button onclick="askAIForSeed()" id="btn-ai-seed" class="px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-sm font-semibold shadow-sm transition flex items-center justify-center gap-2 whitespace-nowrap">
                 <i class="fa-solid fa-wand-magic-sparkles"></i>
                 <span>Consultar siembra con IA</span>
               </button>
@@ -800,40 +314,8 @@
 
   <!-- Footer -->
   <footer class="bg-white border-t border-cream-200 mt-12 py-6">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row items-center justify-between gap-3 text-xs text-stone-500">
-      <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500">
+      <div class="flex items-center gap-2">
         <i class="fa-solid fa-leaf text-sage-600"></i>
         <span><strong>Mi Jardín & Huerto</strong> — Tus datos y fotos se guardan localmente en tu navegador.</span>
       </div>
@@ -846,35 +328,11 @@
   <!-- ===================================================================== -->
   <!-- MODAL 1: AÑADIR / EDITAR PLANTA                                       -->
   <!-- ===================================================================== -->
-  <div id="plant-modal" class="fixed inset-0 z-40 hidden bg-stone-900/50 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+  <div id="plant-modal" class="fixed inset-0 z-40 hidden bg-stone-900/50 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
     <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-7 shadow-xl border border-cream-200 my-auto max-h-[92vh] overflow-y-auto">
-      <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-between pb-4 border-b border-cream-200">
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2.5">
-          <div class="w-9 h-9 rounded-xl bg-sage-100 text-sage-700 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center">
+      <div class="flex items-center justify-between pb-4 border-b border-cream-200">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center">
             <i class="fa-solid fa-seedling"></i>
           </div>
           <h3 id="plant-modal-title" class="font-serif text-xl font-bold text-stone-800">Añadir Nueva Planta</h3>
@@ -903,24 +361,8 @@
         </div>
 
         <!-- Sugerencia automática de frecuencia según especie -->
-        <div id="species-quick-hint" class="hidden bg-sage-50 border border-sage-200 rounded-2xl p-3.5 text-xs text-sage-800 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-start justify-between gap-3">
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-start gap-2.5">
+        <div id="species-quick-hint" class="hidden bg-sage-50 border border-sage-200 rounded-2xl p-3.5 text-xs text-sage-800 flex items-start justify-between gap-3">
+          <div class="flex items-start gap-2.5">
             <i class="fa-solid fa-sparkles text-sage-600 mt-0.5"></i>
             <div>
               <p class="font-semibold" id="hint-species-title">Especie reconocida</p>
@@ -952,68 +394,12 @@
         <!-- Subida de Fotografía Real -->
         <div>
           <label class="block text-xs font-semibold text-stone-700 uppercase tracking-wider mb-1.5">Fotografía de tu planta</label>
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row items-center gap-4 bg-cream-50 p-4 rounded-2xl border border-dashed border-sage-300">
+          <div class="flex flex-col sm:flex-row items-center gap-4 bg-cream-50 p-4 rounded-2xl border border-dashed border-sage-300">
             <img id="photo-preview" src="" alt="Vista previa" class="w-24 h-24 rounded-2xl object-cover border border-cream-200 bg-white shrink-0" />
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 space-y-2 text-center sm:text-left">
+            <div class="flex-1 space-y-2 text-center sm:text-left">
               <p class="text-xs text-stone-600">Sube una foto desde tu cámara o galería. La optimizaremos automáticamente para guardarla de forma rápida y segura.</p>
-              <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--wrap justify-center sm:justify-start gap-2">
-                <label class="px-3.5 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-semibold cursor-pointer transition inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5">
+              <div class="flex flex-wrap justify-center sm:justify-start gap-2">
+                <label class="px-3.5 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-semibold cursor-pointer transition inline-flex items-center gap-1.5">
                   <i class="fa-solid fa-camera"></i>
                   <span>Subir foto</span>
                   <input type="file" id="plant-photo-input" accept="image/*" onchange="handlePhotoUpload(event)" class="hidden" />
@@ -1032,168 +418,155 @@
           <textarea id="plant-notes" rows="2" placeholder="Ej. Junto a la ventana del salón, pulverizar hojas en verano..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"></textarea>
         </div>
 
-        <!-- DATOS DEL ENTORNO DE LA PLANTA -->
-        <div class="mt-5 border-t border-cream-200 pt-4 space-y-4">
-          <div>
-            <h3 class="text-sm font-bold text-sage-800">
-              <i class="fa-solid fa-leaf mr-2"></i>Condiciones de cultivo y entorno
-            </h3>
-            <p class="text-xs text-stone-500 mt-1">
-              Datos opcionales para adaptar los cuidados a las condiciones reales de tu planta.
-            </p>
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Iluminación</label>
-              <select id="plant-light" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificado</option>
-                <option value="Sol directo">Sol directo</option>
-                <option value="Luz indirecta brillante">Luz indirecta brillante</option>
-                <option value="Luz media">Luz media</option>
-                <option value="Poca luz">Poca luz</option>
-              </select>
-            </div>
+       
+<!-- DATOS DEL ENTORNO DE LA PLANTA -->
+<div class="mt-5 border-t border-cream-200 pt-4 space-y-4">
+  <div>
+    <h3 class="text-sm font-bold text-sage-800">
+      <i class="fa-solid fa-leaf mr-2"></i>Condiciones de cultivo y entorno
+    </h3>
+    <p class="text-xs text-stone-500 mt-1">
+      Datos opcionales para adaptar los cuidados a las condiciones reales de tu planta.
+    </p>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Horas de luz al día</label>
-              <input id="plant-light-hours" type="number" min="0" max="24" placeholder="Ej. 6"
-                class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Iluminación</label>
+        <select id="plant-light" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificado</option>
+            <option value="Sol directo">Sol directo</option>
+            <option value="Luz indirecta brillante">Luz indirecta brillante</option>
+            <option value="Luz media">Luz media</option>
+            <option value="Poca luz">Poca luz</option>
+        </select>
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Humedad ambiental</label>
-              <select id="plant-humidity" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificada</option>
-                <option value="Baja">Baja</option>
-                <option value="Media">Media</option>
-                <option value="Alta">Alta</option>
-              </select>
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Horas de luz al día</label>
+        <input id="plant-light-hours" type="number" min="0" max="24" placeholder="Ej. 6"
+            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Temperatura habitual (°C)</label>
-              <input id="plant-temperature" type="number" placeholder="Ej. 22"
-                class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Humedad ambiental</label>
+        <select id="plant-humidity" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificada</option>
+            <option value="Baja">Baja</option>
+            <option value="Media">Media</option>
+            <option value="Alta">Alta</option>
+        </select>
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Ubicación</label>
-              <select id="plant-location" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificada</option>
-                <option value="Interior">Interior</option>
-                <option value="Exterior">Exterior</option>
-                <option value="Invernadero">Invernadero</option>
-              </select>
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Temperatura habitual (°C)</label>
+        <input id="plant-temperature" type="number" placeholder="Ej. 22"
+            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Orientación de ventana</label>
-              <select id="plant-orientation" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificada</option>
-                <option value="Norte">Norte</option>
-                <option value="Sur">Sur</option>
-                <option value="Este">Este</option>
-                <option value="Oeste">Oeste</option>
-              </select>
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Ubicación</label>
+        <select id="plant-location" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificada</option>
+            <option value="Interior">Interior</option>
+            <option value="Exterior">Exterior</option>
+            <option value="Invernadero">Invernadero</option>
+        </select>
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Distancia a la ventana</label>
-              <select id="plant-window-distance" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificada</option>
-                <option value="Junto a la ventana">Junto a la ventana</option>
-                <option value="Menos de 1 metro">Menos de 1 metro</option>
-                <option value="Entre 1 y 2 metros">Entre 1 y 2 metros</option>
-                <option value="Más de 2 metros">Más de 2 metros</option>
-              </select>
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Orientación de ventana</label>
+        <select id="plant-orientation" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificada</option>
+            <option value="Norte">Norte</option>
+            <option value="Sur">Sur</option>
+            <option value="Este">Este</option>
+            <option value="Oeste">Oeste</option>
+        </select>
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Tamaño de maceta</label>
-              <input id="plant-pot-size" type="text" placeholder="Ej. 20 cm de diámetro"
-                class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Distancia a la ventana</label>
+        <select id="plant-window-distance" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificada</option>
+            <option value="Junto a la ventana">Junto a la ventana</option>
+            <option value="Menos de 1 metro">Menos de 1 metro</option>
+            <option value="Entre 1 y 2 metros">Entre 1 y 2 metros</option>
+            <option value="Más de 2 metros">Más de 2 metros</option>
+        </select>
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Drenaje de la maceta</label>
-              <select id="plant-drainage" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificado</option>
-                <option value="Sí, tiene agujeros">Sí, tiene agujeros</option>
-                <option value="No tiene agujeros">No tiene agujeros</option>
-              </select>
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Tamaño de maceta</label>
+        <input id="plant-pot-size" type="text" placeholder="Ej. 20 cm de diámetro"
+            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Último trasplante</label>
-              <input id="plant-last-repot" type="date"
-                class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Drenaje de la maceta</label>
+        <select id="plant-drainage" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificado</option>
+            <option value="Sí, tiene agujeros">Sí, tiene agujeros</option>
+            <option value="No tiene agujeros">No tiene agujeros</option>
+        </select>
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Tipo de agua</label>
-              <select id="plant-water-type" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificado</option>
-                <option value="Agua del grifo">Agua del grifo</option>
-                <option value="Agua filtrada">Agua filtrada</option>
-                <option value="Agua de lluvia">Agua de lluvia</option>
-              </select>
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Último trasplante</label>
+        <input id="plant-last-repot" type="date"
+            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+    </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Estado de la planta</label>
-              <select id="plant-growth-stage" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-                <option value="">No especificado</option>
-                <option value="Crecimiento">Crecimiento</option>
-                <option value="Floración">Floración</option>
-                <option value="Reposo">Reposo</option>
-              </select>
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Tipo de agua</label>
+        <select id="plant-water-type" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificado</option>
+            <option value="Agua del grifo">Agua del grifo</option>
+            <option value="Agua filtrada">Agua filtrada</option>
+            <option value="Agua de lluvia">Agua de lluvia</option>
+        </select>
+    </div>
 
-            <div class="sm:col-span-2">
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Calefacción, aire acondicionado o corrientes</label>
-              <input id="plant-air-exposure" type="text"
-                placeholder="Ej. Cerca de un radiador, aire acondicionado o corrientes de aire"
-                class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            </div>
+    <div>
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Estado de la planta</label>
+        <select id="plant-growth-stage" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+            <option value="">No especificado</option>
+            <option value="Crecimiento">Crecimiento</option>
+            <option value="Floración">Floración</option>
+            <option value="Reposo">Reposo</option>
+        </select>
+    </div>
 
-            <div class="sm:col-span-2">
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Abonados y tratamientos</label>
-              <textarea id="plant-treatments" rows="2"
-                placeholder="Ej. Abono líquido cada 15 días, tratamiento contra cochinilla..."
-                class="w-full p-2 rounded-lg border border-stone-300 text-sm"></textarea>
-            </div>
+    <div class="sm:col-span-2">
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Calefacción, aire acondicionado o corrientes</label>
+        <input id="plant-air-exposure" type="text"
+            placeholder="Ej. Cerca de un radiador, aire acondicionado o corrientes de aire"
+            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
+    </div>
 
-            <div class="sm:col-span-2">
-              <label class="block text-xs font-semibold text-stone-700 mb-1">Cambios de ubicación y observaciones</label>
-              <textarea id="plant-environment-notes" rows="2"
-                placeholder="Anota cambios de ubicación u otras condiciones importantes..."
-                class="w-full p-2 rounded-lg border border-stone-300 text-sm"></textarea>
-            </div>
-          </div>
-        </div>
-        <!-- FIN DATOS DEL ENTORNO -->
+    <div class="sm:col-span-2">
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Abonados y tratamientos</label>
+        <textarea id="plant-treatments" rows="2"
+            placeholder="Ej. Abono líquido cada 15 días, tratamiento contra cochinilla..."
+            class="w-full p-2 rounded-lg border border-stone-300 text-sm"></textarea>
+    </div>
 
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-end gap-3 pt-3 border-t border-cream-200">
+    <div class="sm:col-span-2">
+        <label class="block text-xs font-semibold text-stone-700 mb-1">Cambios de ubicación y observaciones</label>
+        <textarea id="plant-environment-notes" rows="2"
+            placeholder="Anota cambios de ubicación u otras condiciones importantes..."
+            class="w-full p-2 rounded-lg border border-stone-300 text-sm"></textarea>
+    </div>
+
+</div>
+
+<!-- FIN DATOS DEL ENTORNO -->
+
+        <div class="flex items-center justify-end gap-3 pt-3 border-t border-cream-200">
           <button type="button" onclick="closeAddPlantModal()" class="px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-sm font-semibold transition">
             Cancelar
           </button>
-          <button type="submit" class="px-5 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-sm font-semibold shadow-sm transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2">
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-sm font-semibold shadow-sm transition flex items-center gap-2">
             <i class="fa-solid fa-check"></i>
             <span>Guardar Planta</span>
           </button>
@@ -1205,27 +578,11 @@
   <!-- ===================================================================== -->
   <!-- MODAL 2: SUGERENCIAS DE CUIDADO (BASE DE DATOS + ASISTENTE IA)        -->
   <!-- ===================================================================== -->
-  <div id="care-modal" class="fixed inset-0 z-40 hidden bg-stone-900/50 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+  <div id="care-modal" class="fixed inset-0 z-40 hidden bg-stone-900/50 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
     <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-7 shadow-xl border border-cream-200 my-auto max-h-[92vh] overflow-y-auto">
-      <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-start justify-between gap-3 pb-4 border-b border-cream-200">
+      <div class="flex items-start justify-between gap-3 pb-4 border-b border-cream-200">
         <div>
-          <span id="care-modal-badge" class="inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sage-100 text-sage-700 mb-1">
+          <span id="care-modal-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sage-100 text-sage-700 mb-1">
             Guía Botánica
           </span>
           <h3 id="care-modal-title" class="font-serif text-xl sm:text-2xl font-bold text-stone-800">Cuidados de la planta</h3>
@@ -1241,122 +598,24 @@
       </div>
 
       <section class="mt-5 rounded-2xl border border-sage-200 bg-sage-50/70 p-4 sm:p-5">
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-start gap-3">
-          <div class="w-10 h-10 shrink-0 rounded-xl bg-sage-100 text-sage-700 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center"><i class="fa-solid fa-camera text-lg"></i></div>
-          <div>
-            <h4 class="font-serif font-bold text-stone-800">Diagnóstico de la planta con IA</h4>
-            <p class="text-xs text-stone-600 mt-1">Analiza una foto para detectar señales visibles de estrés, plagas o enfermedades y recibir recomendaciones.</p>
-          </div>
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 shrink-0 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center"><i class="fa-solid fa-camera text-lg"></i></div>
+          <div><h4 class="font-serif font-bold text-stone-800">Diagnóstico de la planta con IA</h4>
+          <p class="text-xs text-stone-600 mt-1">Analiza una foto para detectar señales visibles de estrés, plagas o enfermedades y recibir recomendaciones.</p></div>
         </div>
-        <div class="mt-3 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row gap-2">
-          <label class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 cursor-pointer text-center px-3 py-2.5 rounded-xl border border-sage-300 bg-white hover:bg-sage-50 text-xs font-semibold text-sage-800">
+        <div class="mt-3 flex flex-col sm:flex-row gap-2">
+          <label class="flex-1 cursor-pointer text-center px-3 py-2.5 rounded-xl border border-sage-300 bg-white hover:bg-sage-50 text-xs font-semibold text-sage-800">
             <i class="fa-solid fa-camera mr-1"></i> Elegir / hacer foto
             <input id="plant-diagnosis-photo" type="file" accept="image/*" capture="environment" class="hidden" onchange="handleDiagnosisPhotoUpload(event)">
           </label>
-          <button id="btn-diagnose-plant" onclick="diagnoseCurrentPlant()" class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 px-3 py-2.5 rounded-xl bg-sage-700 hover:bg-sage-800 text-white text-xs font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Analizar foto</span></button>
+          <button id="btn-diagnose-plant" onclick="diagnoseCurrentPlant()" class="flex-1 px-3 py-2.5 rounded-xl bg-sage-700 hover:bg-sage-800 text-white text-xs font-semibold transition flex items-center justify-center gap-2"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Analizar foto</span></button>
         </div>
         <p id="diagnosis-photo-status" class="text-[11px] text-stone-500 mt-2">Se utilizará la foto de la ficha si ya tiene una; también puedes elegir otra.</p>
         <div id="plant-diagnosis-result" class="hidden mt-4 rounded-xl bg-white border border-sage-200 p-4 text-sm text-stone-700 leading-relaxed"></div>
       </section>
 
-      <div class="mt-6 pt-4 border-t border-cream-200 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row items-center justify-between gap-3">
-        <button id="btn-ask-ai-care" onclick="generateAICareForCurrentPlant()" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2">
+      <div class="mt-6 pt-4 border-t border-cream-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <button id="btn-ask-ai-care" onclick="generateAICareForCurrentPlant()" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs font-semibold transition flex items-center justify-center gap-2">
           <i class="fa-solid fa-wand-magic-sparkles"></i>
           <span>Profundizar / Consultar con IA</span>
         </button>
@@ -1370,33 +629,9 @@
   <!-- ===================================================================== -->
   <!-- MODAL 3: HISTORIAL DETALLADO DE RIEGOS                                -->
   <!-- ===================================================================== -->
-  <div id="history-modal" class="fixed inset-0 z-40 hidden bg-stone-900/50 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-xl border border-cream-200 my-auto max-h-[90vh] flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col">
-      <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-between pb-4 border-b border-cream-200">
+  <div id="history-modal" class="fixed inset-0 z-40 hidden bg-stone-900/50 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-xl border border-cream-200 my-auto max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between pb-4 border-b border-cream-200">
         <div>
           <h3 id="history-modal-title" class="font-serif text-xl font-bold text-stone-800">Historial de Riegos</h3>
           <p id="history-modal-subtitle" class="text-xs text-stone-500"></p>
@@ -1407,67 +642,19 @@
       </div>
 
       <!-- Añadir riego manual en fecha anterior -->
-      <div class="mt-4 bg-cream-50 p-3.5 rounded-2xl border border-cream-200 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row items-stretch sm:items-center gap-2">
-        <input type="datetime-local" id="manual-water-datetime" class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 px-3 py-2 rounded-xl bg-white border border-cream-200 text-xs focus:outline-none focus:ring-2 focus:ring-sage-500" />
+      <div class="mt-4 bg-cream-50 p-3.5 rounded-2xl border border-cream-200 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+        <input type="datetime-local" id="manual-water-datetime" class="flex-1 px-3 py-2 rounded-xl bg-white border border-cream-200 text-xs focus:outline-none focus:ring-2 focus:ring-sage-500" />
         <button onclick="addManualWateringRecord()" class="px-3.5 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-semibold transition whitespace-nowrap">
           <i class="fa-solid fa-plus mr-1"></i> Añadir fecha
         </button>
       </div>
 
       <!-- Lista de registros -->
-      <div id="history-list" class="mt-4 space-y-2 overflow-y-auto flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 pr-1 max-h-72">
+      <div id="history-list" class="mt-4 space-y-2 overflow-y-auto flex-1 pr-1 max-h-72">
         <!-- Renderizado por JS -->
       </div>
 
-      <div class="mt-5 pt-3 border-t border-cream-200 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- justify-end">
+      <div class="mt-5 pt-3 border-t border-cream-200 flex justify-end">
         <button onclick="closeHistoryModal()" class="px-5 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs font-semibold transition">
           Listo
         </button>
@@ -1910,9 +1097,11 @@
     // =========================================================================
     function getDaysSinceLastWatering(plant) {
       if (!plant.wateringHistory || plant.wateringHistory.length === 0) return null;
+      // Ordenar historial del más reciente al más antiguo
       const sorted = [...plant.wateringHistory].sort((a, b) => new Date(b) - new Date(a));
       const lastDate = new Date(sorted[0]);
       const now = new Date();
+      // Diferencia en días naturales o fraccional redondeada
       const diffMs = now - lastDate;
       const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
       return Math.max(0, diffDays);
@@ -1938,15 +1127,23 @@
           label: remaining === 0 ? '¡Toca riego hoy!' : `Atrasada ${Math.abs(remaining)}d`,
           badgeClass: 'bg-terracotta-100 text-terracotta-600 border-terracotta-200',
           dotClass: 'bg-terracotta-500 animate-pulse',
-          daysText: days === 0 ? 'Regada hoy' : `Hace ${days}${days === 1 ? 'día' : 'días'}`
+          daysText: days === 0 ? 'Regada hoy' : `Hace ${days} ${days === 1 ? 'día' : 'días'}`
         };
       } else if (remaining <= 1 || (freq >= 6 && remaining <= 2)) {
         return {
           code: 'soon',
-          label: `Riego en ${remaining} ${remaining === 1 ? 'día' : 'días'}`, badgeClass: 'bg-amber-100 text-amber-800 border-amber-200', dotClass: 'bg-amber-500', daysText: days === 0 ? 'Regada hoy' : `Hace ${days} ${days === 1 ? 'día' : 'días'}` }; } else { return { code: 'ok', label: `Al día (en ${remaining}d)`,
+          label: `Riego en ${remaining} ${remaining === 1 ? 'día' : 'días'}`,
+          badgeClass: 'bg-amber-100 text-amber-800 border-amber-200',
+          dotClass: 'bg-amber-500',
+          daysText: days === 0 ? 'Regada hoy' : `Hace ${days} ${days === 1 ? 'día' : 'días'}`
+        };
+      } else {
+        return {
+          code: 'ok',
+          label: `Al día (en ${remaining}d)`,
           badgeClass: 'bg-sage-100 text-sage-700 border-sage-200',
           dotClass: 'bg-sage-500',
-          daysText: days === 0 ? 'Regada hoy' : `Hace ${days}${days === 1 ? 'día' : 'días'}`
+          daysText: days === 0 ? 'Regada hoy' : `Hace ${days} ${days === 1 ? 'día' : 'días'}`
         };
       }
     }
@@ -1974,112 +1171,51 @@
         : 'bg-sage-800 text-white border-sage-700';
       const icon = type === 'error' ? 'fa-circle-exclamation' : 'fa-circle-check';
 
-      toast.className = `pointer-events-auto flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-3 px-4 py-3 rounded-2xl shadow-lg border text-xs sm:text-sm font-medium transition-all duration-300 transform translate-y-2 opacity-0 ${colors}`;
-      toast.innerHTML = `<i class="fa-solid ${icon} text-base shrink-0"></i><span>${message}</span>`;  container.appendChild(toast); requestAnimationFrame(() => { toast.classList.remove('translate-y-2', 'opacity-0'); });  setTimeout(() => { toast.classList.add('opacity-0', 'translate-y-2'); setTimeout(() => toast.remove(), 300); }, 3400); }  // ========================================================================= // 6. NAVEGACIÓN ENTRE PESTAÑAS // ========================================================================= function switchTab(tab) { const viewPlants = document.getElementById('view-plants'); const viewSeeds = document.getElementById('view-seeds'); const btnPlants = document.getElementById('tab-btn-plants'); const btnSeeds = document.getElementById('tab-btn-seeds');  if (tab === 'plants') { viewPlants.classList.remove('hidden'); viewSeeds.classList.add('hidden'); btnPlants.className = 'flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial px-4 py-2 rounded-xl text-sm font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2 bg-sage-600 text-white shadow-sm'; btnSeeds.className = 'flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial px-4 py-2 rounded-xl text-sm font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2 text-stone-600 hover:text-sage-800'; } else { viewPlants.classList.add('hidden'); viewSeeds.classList.remove('hidden'); btnSeeds.className = 'flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial px-4 py-2 rounded-xl text-sm font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2 bg-sage-600 text-white shadow-sm'; btnPlants.className = 'flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--initial px-4 py-2 rounded-xl text-sm font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2 text-stone-600 hover:text-sage-800'; } }  // ========================================================================= // 7. RENDERIZADO DE TARJETAS DE PLANTAS Y ACCIONES // ========================================================================= function setStatusFilter(filter) { currentFilter = filter; document.querySelectorAll('.filter-pill').forEach(btn => { btn.className = 'filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-cream-100 text-stone-600 hover:bg-cream-200 whitespace-nowrap transition'; }); const activeBtn = document.getElementById(`filter-btn-${filter}`);
+      toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-2xl shadow-lg border text-xs sm:text-sm font-medium transition-all duration-300 transform translate-y-2 opacity-0 ${colors}`;
+      toast.innerHTML = `<i class="fa-solid ${icon} text-base shrink-0"></i><span>${message}</span>`;
+
+      container.appendChild(toast);
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3400);
+    }
+
+    // =========================================================================
+    // 6. NAVEGACIÓN ENTRE PESTAÑAS
+    // =========================================================================
+    function switchTab(tab) {
+      const viewPlants = document.getElementById('view-plants');
+      const viewSeeds = document.getElementById('view-seeds');
+      const btnPlants = document.getElementById('tab-btn-plants');
+      const btnSeeds = document.getElementById('tab-btn-seeds');
+
+      if (tab === 'plants') {
+        viewPlants.classList.remove('hidden');
+        viewSeeds.classList.add('hidden');
+        btnPlants.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-600 text-white shadow-sm';
+        btnSeeds.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-600 hover:text-sage-800';
+      } else {
+        viewPlants.classList.add('hidden');
+        viewSeeds.classList.remove('hidden');
+        btnSeeds.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-600 text-white shadow-sm';
+        btnPlants.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-600 hover:text-sage-800';
+      }
+    }
+
+    // =========================================================================
+    // 7. RENDERIZADO DE TARJETAS DE PLANTAS Y ACCIONES
+    // =========================================================================
+    function setStatusFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.className = 'filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-cream-100 text-stone-600 hover:bg-cream-200 whitespace-nowrap transition';
+      });
+      const activeBtn = document.getElementById(`filter-btn-${filter}`);
       if (activeBtn) {
         activeBtn.className = 'filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-sage-600 text-white whitespace-nowrap transition';
       }
@@ -2090,6 +1226,7 @@
       const grid = document.getElementById('plants-grid');
       const searchQuery = (document.getElementById('filter-search').value || '').toLowerCase().trim();
 
+      // Actualizar contadores globales
       let urgentCount = 0;
       let soonCount = 0;
       let okCount = 0;
@@ -2110,36 +1247,30 @@
       if (plants.length === 0) {
         summaryEl.textContent = 'Aún no tienes plantas registradas. ¡Añade tu primera planta para empezar!';
       } else if (urgentCount > 0) {
-        summaryEl.textContent = `Tienes ${urgentCount}${urgentCount === 1 ? 'planta que necesita' : 'plantas que necesitan'} riego hoy.`;
+        summaryEl.textContent = `Tienes ${urgentCount} ${urgentCount === 1 ? 'planta que necesita' : 'plantas que necesitan'} riego hoy.`;
       } else {
         summaryEl.textContent = '¡Todas tus plantas están bien hidratadas y felices!';
       }
 
+      // Filtrar plantas
       const filtered = plants.filter(plant => {
         const st = getPlantWateringStatus(plant);
         if (currentFilter !== 'all' && st.code !== currentFilter) return false;
         if (searchQuery) {
-          const hay = `${plant.nickname} ${plant.species}${plant.notes || ''}`.toLowerCase();
+          const hay = `${plant.nickname} ${plant.species} ${plant.notes || ''}`.toLowerCase();
           if (!hay.includes(searchQuery)) return false;
         }
         return true;
       });
 
+      // Ordenar: urgentes primero
       const priority = { urgent: 0, soon: 1, ok: 2 };
       filtered.sort((a, b) => priority[getPlantWateringStatus(a).code] - priority[getPlantWateringStatus(b).code]);
 
       if (filtered.length === 0) {
         grid.innerHTML = `
           <div class="col-span-full bg-white rounded-3xl p-10 text-center border border-cream-200 space-y-3">
-            <div class="w-14 h-14 rounded-2xl bg-sage-50 text-sage-600 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center mx-auto text-2xl">
+            <div class="w-14 h-14 rounded-2xl bg-sage-50 text-sage-600 flex items-center justify-center mx-auto text-2xl">
               <i class="fa-solid fa-leaf"></i>
             </div>
             <h3 class="font-serif text-lg font-bold text-stone-800">No se encontraron plantas</h3>
@@ -2155,82 +1286,26 @@
         const photoSrc = plant.photo || getBotanicalFallbackSVG(plant.species);
 
         return `
-          <article class="bg-white rounded-3xl border border-cream-200 shadow-sm hover:shadow-md transition overflow-hidden flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col">
+          <article class="bg-white rounded-3xl border border-cream-200 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
             <!-- Cabecera visual con foto -->
             <div class="relative h-52 bg-cream-100 overflow-hidden group">
-              <img src="${photoSrc}" alt="${escapeHtml(plant.nickname)}" loading
-	
-	
-		
-	
-	
-		Activar hasta 35,00% cashback
-	
-="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <img src="${photoSrc}" alt="${escapeHtml(plant.nickname)}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent"></div>
 
               <!-- Indicador de estado de riego -->
               <div class="absolute top-3 left-3">
-                <span class="inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border backdrop-blur-md bg-white/95 shadow-sm ${status.badgeClass}">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border backdrop-blur-md bg-white/95 shadow-sm ${status.badgeClass}">
                   <span class="w-2 h-2 rounded-full ${status.dotClass}"></span>
                   ${status.label}
                 </span>
               </div>
 
               <!-- Acciones editar / eliminar -->
-              <div class="absolute top-3 right-3 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- gap-1.5">
-                <button onclick="openEditPlantModal('${plant.id}')" title="Editar planta" class="w-8 h-8 rounded-xl bg-white/90 hover:bg-white text-stone-700 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center shadow-sm transition">
+              <div class="absolute top-3 right-3 flex gap-1.5">
+                <button onclick="openEditPlantModal('${plant.id}')" title="Editar planta" class="w-8 h-8 rounded-xl bg-white/90 hover:bg-white text-stone-700 flex items-center justify-center shadow-sm transition">
                   <i class="fa-solid fa-pen text-xs"></i>
                 </button>
-                <button onclick="requestDeletePlant('${plant.id}')" title="Eliminar planta" class="w-8 h-8 rounded-xl bg-white/90 hover:bg-terracotta-500 hover:text-white text-stone-700 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center shadow-sm transition">
+                <button onclick="requestDeletePlant('${plant.id}')" title="Eliminar planta" class="w-8 h-8 rounded-xl bg-white/90 hover:bg-terracotta-500 hover:text-white text-stone-700 flex items-center justify-center shadow-sm transition">
                   <i class="fa-solid fa-trash-can text-xs"></i>
                 </button>
               </div>
@@ -2238,15 +1313,7 @@
               <!-- Nombre y especie sobre imagen -->
               <div class="absolute bottom-3 left-4 right-4 text-white">
                 <h3 class="font-serif text-xl font-bold leading-tight truncate">${escapeHtml(plant.nickname)}</h3>
-                <p class="text-xs text-cream-100/95 font-medium truncate flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5 mt-0.5">
+                <p class="text-xs text-cream-100/95 font-medium truncate flex items-center gap-1.5 mt-0.5">
                   <i class="fa-solid fa-tag text-[10px]"></i>
                   <span>${escapeHtml(plant.species)}</span>
                 </p>
@@ -2254,31 +1321,7 @@
             </div>
 
             <!-- Cuerpo de la tarjeta -->
-            <div class="p-5 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--1 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col justify-between space-y-4">
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
               <div class="space-y-3">
                 <!-- Métricas de riego -->
                 <div class="grid grid-cols-2 gap-2.5 bg-cream-50 p-3 rounded-2xl border border-cream-200/80">
@@ -2288,7 +1331,7 @@
                   </div>
                   <div class="border-l border-cream-200 pl-2.5">
                     <div class="text-[11px] text-stone-400 uppercase font-semibold">Frecuencia</div>
-                    <div class="text-xs sm:text-sm font-bold text-sage-700 mt-0.5">Cada ${plant.frequency}${plant.frequency == 1 ? 'día' : 'días'}</div>
+                    <div class="text-xs sm:text-sm font-bold text-sage-700 mt-0.5">Cada ${plant.frequency} ${plant.frequency == 1 ? 'día' : 'días'}</div>
                   </div>
                 </div>
 
@@ -2301,41 +1344,17 @@
 
               <!-- Botonera de interacción -->
               <div class="space-y-2 pt-1">
-                <button onclick="waterPlantToday('${plant.id}')" class="w-full py-2.5 px-4 rounded-xl bg-sage-600 hover:bg-sage-700 active:scale-[0.99] text-white font-semibold text-sm shadow-sm transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-2">
+                <button onclick="waterPlantToday('${plant.id}')" class="w-full py-2.5 px-4 rounded-xl bg-sage-600 hover:bg-sage-700 active:scale-[0.99] text-white font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2">
                   <i class="fa-solid fa-droplet"></i>
                   <span>¡Regar hoy!</span>
                 </button>
 
                 <div class="grid grid-cols-2 gap-2">
-                  <button onclick="openCareModal('${plant.id}')" class="py-2 px-3 rounded-xl bg-terracotta-50 hover:bg-terracotta-100 text-terracotta-600 border border-terracotta-100 text-xs font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-1.5">
+                  <button onclick="openCareModal('${plant.id}')" class="py-2 px-3 rounded-xl bg-terracotta-50 hover:bg-terracotta-100 text-terracotta-600 border border-terracotta-100 text-xs font-semibold transition flex items-center justify-center gap-1.5">
                     <i class="fa-solid fa-book-open-reader"></i>
                     <span>Cuidados</span>
                   </button>
-                  <button onclick="openHistoryModal('${plant.id}')" class="py-2 px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-1.5">
+                  <button onclick="openHistoryModal('${plant.id}')" class="py-2 px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-xs font-semibold transition flex items-center justify-center gap-1.5">
                     <i class="fa-solid fa-clock-rotate-left"></i>
                     <span>Historial (${totalWaterings})</span>
                   </button>
@@ -2354,7 +1373,21 @@
       plants[idx].wateringHistory.unshift(new Date().toISOString());
       savePlantsToStorage();
       renderPlants();
-      showToast(`¡Riego registrado para ${plants[idx].nickname}! 💧`); }  // Confirmación inline segura sin usar confirm() let pendingDeleteId = null; function requestDeletePlant(plantId) { const plant = plants.find(p => String(p.id) === String(plantId)); if (!plant) return;  if (pendingDeleteId === plantId) { plants = plants.filter(p => p.id !== plantId); savePlantsToStorage(); renderPlants(); pendingDeleteId = null; showToast(`"${plant.nickname}" eliminada de tu jardín.`);
+      showToast(`¡Riego registrado para ${plants[idx].nickname}! 💧`);
+    }
+
+    // Confirmación inline segura sin usar confirm()
+    let pendingDeleteId = null;
+    function requestDeletePlant(plantId) {
+      const plant = plants.find(p => String(p.id) === String(plantId));
+      if (!plant) return;
+
+      if (pendingDeleteId === plantId) {
+        plants = plants.filter(p => p.id !== plantId);
+        savePlantsToStorage();
+        renderPlants();
+        pendingDeleteId = null;
+        showToast(`"${plant.nickname}" eliminada de tu jardín.`);
       } else {
         pendingDeleteId = plantId;
         showToast(`Pulsa de nuevo el icono de papelera en "${plant.nickname}" para confirmar su eliminación.`, 'error');
@@ -2398,6 +1431,7 @@
         hintBox.classList.add('hidden');
       }
 
+      // Actualizar foto SVG por defecto si el usuario no subió imagen personalizada
       if (!currentUploadedPhoto || currentUploadedPhoto.startsWith('data:image/svg+xml')) {
         const preview = getBotanicalFallbackSVG(val || 'Planta');
         currentUploadedPhoto = preview;
@@ -2408,15 +1442,31 @@
     function applySuggestedFrequency() {
       if (suggestedFreqBuffer) {
         document.getElementById('plant-frequency').value = suggestedFreqBuffer;
-        showToast(`Frecuencia ajustada a cada ${suggestedFreqBuffer} días.`); } }  function openAddPlantModal() { document.getElementById('plant-modal-title').textContent = 'Añadir Nueva Planta'; document.getElementById('edit-plant-id').value = ''; document.getElementById('plant-nickname').value = ''; document.getElementById('plant-species').value = ''; document.getElementById('plant-frequency').value = 7; document.getElementById('plant-last-watered').value = new Date().toISOString().split('T')[0]; document.getElementById('plant-notes').value = ''; ['plant-light','plant-light-hours','plant-humidity','plant-temperature','plant-location','plant-orientation','plant-window-distance','plant-pot-size','plant-drainage','plant-last-repot','plant-water-type','plant-growth-stage','plant-air-exposure','plant-treatments','plant-environment-notes'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; }); document.getElementById('species-quick-hint').classList.add('hidden');  currentUploadedPhoto = getBotanicalFallbackSVG('Nueva Planta'); document.getElementById('photo-preview').src = currentUploadedPhoto; const modal = document.getElementById('plant-modal'); modal.classList.remove('hidden'); modal.classList.add('flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
-'); }  function openEditPlantModal(plantId) { const plant = plants.find(p => p.id === plantId); if (!plant) return;  document.getElementById('plant-modal-title').textContent = `Editar: ${plant.nickname}`;
+        showToast(`Frecuencia ajustada a cada ${suggestedFreqBuffer} días.`);
+      }
+    }
+
+    function openAddPlantModal() {
+      document.getElementById('plant-modal-title').textContent = 'Añadir Nueva Planta';
+      document.getElementById('edit-plant-id').value = '';
+      document.getElementById('plant-nickname').value = '';
+      document.getElementById('plant-species').value = '';
+      document.getElementById('plant-frequency').value = 7;
+      document.getElementById('plant-last-watered').value = new Date().toISOString().split('T')[0];
+      document.getElementById('plant-notes').value = '';
+      ['plant-light','plant-light-hours','plant-humidity','plant-temperature','plant-location','plant-orientation','plant-window-distance','plant-pot-size','plant-drainage','plant-last-repot','plant-water-type','plant-growth-stage','plant-air-exposure','plant-treatments','plant-environment-notes'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+      document.getElementById('species-quick-hint').classList.add('hidden');
+
+      currentUploadedPhoto = getBotanicalFallbackSVG('Nueva Planta');
+      document.getElementById('photo-preview').src = currentUploadedPhoto;
+      document.getElementById('plant-modal').classList.remove('hidden');
+    }
+
+    function openEditPlantModal(plantId) {
+      const plant = plants.find(p => p.id === plantId);
+      if (!plant) return;
+
+      document.getElementById('plant-modal-title').textContent = `Editar: ${plant.nickname}`;
       document.getElementById('edit-plant-id').value = plant.id;
       document.getElementById('plant-nickname').value = plant.nickname;
       document.getElementById('plant-species').value = plant.species;
@@ -2430,50 +1480,30 @@
       document.getElementById('plant-notes').value = plant.notes || '';
       currentUploadedPhoto = plant.photo || getBotanicalFallbackSVG(plant.species);
       document.getElementById('photo-preview').src = currentUploadedPhoto;
+      // Recuperar los datos del entorno guardados de esta planta
+const env = plant.environment || {};
 
-      const env = plant.environment || {};
-      document.getElementById('plant-light').value = env.light || '';
-      document.getElementById('plant-light-hours').value = env.lightHours || '';
-      document.getElementById('plant-humidity').value = env.humidity || '';
-      document.getElementById('plant-temperature').value = env.temperature || '';
-      document.getElementById('plant-location').value = env.location || '';
-      document.getElementById('plant-orientation').value = env.orientation || '';
-      document.getElementById('plant-window-distance').value = env.windowDistance || '';
-      document.getElementById('plant-pot-size').value = env.potSize || '';
-      document.getElementById('plant-drainage').value = env.drainage || '';
-      document.getElementById('plant-last-repot').value = env.lastRepot || '';
-      document.getElementById('plant-water-type').value = env.waterType || '';
-      document.getElementById('plant-growth-stage').value = env.growthStage || '';
-      document.getElementById('plant-air-exposure').value = env.airExposure || '';
-      document.getElementById('plant-treatments').value = env.treatments || '';
-      document.getElementById('plant-environment-notes').value = env.environmentNotes || '';
-
+document.getElementById('plant-light').value = env.light || '';
+document.getElementById('plant-light-hours').value = env.lightHours || '';
+document.getElementById('plant-humidity').value = env.humidity || '';
+document.getElementById('plant-temperature').value = env.temperature || '';
+document.getElementById('plant-location').value = env.location || '';
+document.getElementById('plant-orientation').value = env.orientation || '';
+document.getElementById('plant-window-distance').value = env.windowDistance || '';
+document.getElementById('plant-pot-size').value = env.potSize || '';
+document.getElementById('plant-drainage').value = env.drainage || '';
+document.getElementById('plant-last-repot').value = env.lastRepot || '';
+document.getElementById('plant-water-type').value = env.waterType || '';
+document.getElementById('plant-growth-stage').value = env.growthStage || '';
+document.getElementById('plant-air-exposure').value = env.airExposure || '';
+document.getElementById('plant-treatments').value = env.treatments || '';
+document.getElementById('plant-environment-notes').value = env.environmentNotes || '';
       onSpeciesInputChange();
-      const modal = document.getElementById('plant-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
-');
+      document.getElementById('plant-modal').classList.remove('hidden');
     }
 
     function closeAddPlantModal() {
-      const modal = document.getElementById('plant-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
-');
+      document.getElementById('plant-modal').classList.add('hidden');
     }
 
     function resetDefaultPhoto() {
@@ -2528,22 +1558,22 @@
       const lastWateredDateStr = document.getElementById('plant-last-watered').value;
       const notes = document.getElementById('plant-notes').value.trim();
       const environment = {
-        light: document.getElementById('plant-light').value,
-        lightHours: document.getElementById('plant-light-hours').value,
-        humidity: document.getElementById('plant-humidity').value,
-        temperature: document.getElementById('plant-temperature').value,
-        location: document.getElementById('plant-location').value,
-        orientation: document.getElementById('plant-orientation').value,
-        windowDistance: document.getElementById('plant-window-distance').value,
-        potSize: document.getElementById('plant-pot-size').value.trim(),
-        drainage: document.getElementById('plant-drainage').value,
-        lastRepot: document.getElementById('plant-last-repot').value,
-        waterType: document.getElementById('plant-water-type').value,
-        growthStage: document.getElementById('plant-growth-stage').value,
-        airExposure: document.getElementById('plant-air-exposure').value.trim(),
-        treatments: document.getElementById('plant-treatments').value.trim(),
-        environmentNotes: document.getElementById('plant-environment-notes').value.trim()
-      };
+    light: document.getElementById('plant-light').value,
+    lightHours: document.getElementById('plant-light-hours').value,
+    humidity: document.getElementById('plant-humidity').value,
+    temperature: document.getElementById('plant-temperature').value,
+    location: document.getElementById('plant-location').value,
+    orientation: document.getElementById('plant-orientation').value,
+    windowDistance: document.getElementById('plant-window-distance').value,
+    potSize: document.getElementById('plant-pot-size').value.trim(),
+    drainage: document.getElementById('plant-drainage').value,
+    lastRepot: document.getElementById('plant-last-repot').value,
+    waterType: document.getElementById('plant-water-type').value,
+    growthStage: document.getElementById('plant-growth-stage').value,
+    airExposure: document.getElementById('plant-air-exposure').value.trim(),
+    treatments: document.getElementById('plant-treatments').value.trim(),
+    environmentNotes: document.getElementById('plant-environment-notes').value.trim()
+};
 
       if (!nickname || !species) return;
 
@@ -2565,7 +1595,25 @@
               plants[idx].wateringHistory.unshift(newIso);
             }
           }
-          showToast(`Cambios guardados en ${nickname}.`); } } else { const initialHistory = lastWateredDateStr ? [new Date(lastWateredDateStr + 'T12:00:00').toISOString()] : [new Date().toISOString()];  const newPlant = { id: 'plant-' + Date.now(), nickname, species, frequency, photo: currentUploadedPhoto \vert{}\vert{} getBotanicalFallbackSVG(species), notes, environment, wateringHistory: initialHistory }; plants.unshift(newPlant); showToast(`¡${nickname} añadida a tu jardín!`);
+          showToast(`Cambios guardados en ${nickname}.`);
+        }
+      } else {
+        const initialHistory = lastWateredDateStr
+          ? [new Date(lastWateredDateStr + 'T12:00:00').toISOString()]
+          : [new Date().toISOString()];
+
+        const newPlant = {
+          id: 'plant-' + Date.now(),
+          nickname,
+          species,
+          frequency,
+          photo: currentUploadedPhoto || getBotanicalFallbackSVG(species),
+          notes,
+          environment,
+          wateringHistory: initialHistory
+        };
+        plants.unshift(newPlant);
+        showToast(`¡${nickname} añadida a tu jardín!`);
       }
 
       savePlantsToStorage();
@@ -2576,54 +1624,40 @@
     // =========================================================================
     // 9. MODAL HISTORIAL DE RIEGOS
     // =========================================================================
-    function openHistoryModal(plantId) {
-      const plant = plants.find(p => String(p.id) === String(plantId));
-      if (!plant) return;
+    
+function openHistoryModal(plantId) {
+  const plant = plants.find(p => String(p.id) === String(plantId));
+  if (!plant) return;
 
-      activeHistoryPlantId = plantId;
+  activeHistoryPlantId = plantId;
 
-      document.getElementById('history-modal-title').textContent =
-        `Riegos de ${plant.nickname}`;  document.getElementById('history-modal-subtitle').textContent = `${plant.species} · Frecuencia cada ${plant.frequency} días`;
+  document.getElementById('history-modal-title').textContent =
+    `Riegos de ${plant.nickname}`;
 
-      const now = new Date();
-      now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+  document.getElementById('history-modal-subtitle').textContent =
+    `${plant.species} · Frecuencia cada ${plant.frequency} días`;
 
-      document.getElementById('manual-water-datetime').value =
-        now.toISOString().slice(0, 16);
+  const now = new Date();
+  now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
 
-      const modal = document.getElementById('history-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
-');
+  document.getElementById('manual-water-datetime').value =
+    now.toISOString().slice(0, 16);
 
-      try {
-        renderHistoryList();
-      } catch (error) {
-        console.error('Error al cargar historial:', error);
-        document.getElementById('history-list').innerHTML =
-          '<p class="text-center text-rose-600 py-6">Error al cargar el historial.</p>';
-      }
-    }
+  // Abrir primero la ventana
+  document.getElementById('history-modal').classList.remove('hidden');
+
+  // Cargar el contenido después
+  try {
+    renderHistoryList();
+  } catch (error) {
+    console.error('Error al cargar historial:', error);
+    document.getElementById('history-list').innerHTML =
+      '<p class="text-center text-rose-600 py-6">Error al cargar el historial.</p>';
+  }
+}
 
     function closeHistoryModal() {
-      const modal = document.getElementById('history-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
-');
+      document.getElementById('history-modal').classList.add('hidden');
       activeHistoryPlantId = null;
     }
 
@@ -2639,37 +1673,14 @@
       }
 
       listEl.innerHTML = sorted.map((iso, index) => `
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-between bg-cream-50 px-3.5 py-2.5 rounded-xl border border-cream-200 text-xs">
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2.5">
-            <span class="w-6 h-6 rounded-lg bg-sage-100 text-sage-700 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center font-bold text-[11px]">
+        <div class="flex items-center justify-between bg-cream-50 px-3.5 py-2.5 rounded-xl border border-cream-200 text-xs">
+          <div class="flex items-center gap-2.5">
+            <span class="w-6 h-6 rounded-lg bg-sage-100 text-sage-700 flex items-center justify-center font-bold text-[11px]">
               ${sorted.length - index}
             </span>
             <div>
-              <div class="font-semibold text-stone-800">${formatDateTimeES(iso)}</div>${index === 0 ? '<span class="text-[10px] text-sage-600 font-semibold">Último riego registrado</span>' : ''}
+              <div class="font-semibold text-stone-800">${formatDateTimeES(iso)}</div>
+              ${index === 0 ? '<span class="text-[10px] text-sage-600 font-semibold">Último riego registrado</span>' : ''}
             </div>
           </div>
           <button onclick="deleteWateringEntry('${iso}')" title="Eliminar registro" class="p-1.5 rounded-lg text-stone-400 hover:text-terracotta-600 hover:bg-terracotta-50 transition">
@@ -2711,6 +1722,7 @@
     // =========================================================================
     // 10. SUGERENCIAS DE CUIDADO (BASE DE DATOS + GEMINI API)
     // =========================================================================
+    // URL del Cloudflare Worker. La clave IA se guarda como secreto en Cloudflare.
     const PLANT_AI_ENDPOINT = "https://mi-jardin-ia.sarita161992-fa8.workers.dev";
     let currentDiagnosisPhoto = null;
 
@@ -2727,6 +1739,7 @@
       return await callPlantAI({ type: 'text', userQuery, systemPrompt });
     }
 
+
     function handleDiagnosisPhotoUpload(event) {
       const file = event.target.files?.[0];
       if (!file) return;
@@ -2741,7 +1754,7 @@
           const canvas = document.createElement('canvas'); canvas.width = w; canvas.height = h;
           canvas.getContext('2d').drawImage(img, 0, 0, w, h);
           currentDiagnosisPhoto = canvas.toDataURL('image/jpeg', 0.78);
-          document.getElementById('diagnosis-photo-status').textContent = `Foto seleccionada (${w} ×${h}). Pulsa «Analizar foto».`;
+          document.getElementById('diagnosis-photo-status').textContent = `Foto seleccionada (${w} × ${h}). Pulsa «Analizar foto».`;
           document.getElementById('plant-diagnosis-result').classList.add('hidden');
         };
         img.onerror = () => showToast('No se pudo leer la imagen.', 'error');
@@ -2758,209 +1771,160 @@
       const original = btn.innerHTML; btn.disabled = true;
       btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>Analizando...</span>';
       result.classList.remove('hidden');
-      result.innerHTML = '<div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2 text-sage-700"><i class="fa-solid fa-leaf fa-bounce"></i> Analizando la imagen...</div>';
+      result.innerHTML = '<div class="flex items-center gap-2 text-sage-700"><i class="fa-solid fa-leaf fa-bounce"></i> Analizando la imagen...</div>';
       try {
         const answer = await callPlantAI({
-          type: 'plant_diagnosis',
-          imageData: photo,
-          plant: {
-            nickname: activeCarePlant.nickname || '',
-            species: activeCarePlant.species || '',
-            notes: activeCarePlant.notes || '',
-            wateringFrequencyDays: activeCarePlant.frequency || null,
-            environment: activeCarePlant.environment || {}
-          }
-        });
+    type: 'plant_diagnosis',
+    imageData: photo,
+    plant: {
+        nickname: activeCarePlant.nickname || '',
+        species: activeCarePlant.species || '',
+        notes: activeCarePlant.notes || '',
+        wateringFrequencyDays: activeCarePlant.frequency || null,
+        environment: activeCarePlant.environment || {}
+    }
+});
         result.innerHTML = `<div class="font-semibold text-sage-800 mb-2"><i class="fa-solid fa-stethoscope mr-1"></i> Resultado del análisis</div><div class="whitespace-pre-wrap">${escapeHtml(answer)}</div><p class="mt-3 pt-3 border-t border-sage-100 text-[11px] text-stone-500">Evaluación orientativa basada en lo visible en la foto; no sustituye una revisión presencial.</p>`;
       } catch (err) {
         result.innerHTML = `<div class="text-rose-700 font-semibold mb-1">No se ha podido completar el análisis</div><p>${escapeHtml(err.message || 'Error desconocido')}</p>`;
       } finally { btn.disabled = false; btn.innerHTML = original; }
     }
 
-    function renderPlantActivityHistory(plant) {
-      return;
-    }
+    
+function openCareModal(plantId) {
+  const plant = plants.find(p => String(p.id) === String(plantId));
+  if (!plant) {
+    console.error('No se encuentra la planta:', plantId);
+    return;
+  }
 
-    function openCareModal(plantId) {
-      const plant = plants.find(p => String(p.id) === String(plantId));
-      if (!plant) {
-        console.error('No se encuentra la planta:', plantId);
-        return;
-      }
+  activeCarePlant = plant;
+  currentDiagnosisPhoto = null;
 
-      activeCarePlant = plant;
-      currentDiagnosisPhoto = null;
+  const modal = document.getElementById('care-modal');
+  const bodyEl = document.getElementById('care-modal-body');
+  const badgeEl = document.getElementById('care-modal-badge');
 
-      const modal = document.getElementById('care-modal');
-      const bodyEl = document.getElementById('care-modal-body');
-      const badgeEl = document.getElementById('care-modal-badge');
+  // Abrir la ventana inmediatamente
+  modal.classList.remove('hidden');
 
-      modal.classList.remove('hidden');
-      modal.classList.add('flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
-');
+  document.getElementById('care-modal-title').textContent =
+    `Cuidados para ${plant.nickname || plant.species || 'tu planta'}`;
 
-      document.getElementById('care-modal-title').textContent =
-        `Cuidados para ${plant.nickname || plant.species || 'tu planta'}`;
+  document.getElementById('care-modal-subtitle').textContent =
+    `Especie indicada: ${plant.species || 'No especificada'}`;
 
-      document.getElementById('care-modal-subtitle').textContent =
-        `Especie indicada: ${plant.species || 'No especificada'}`;
+  const diagnosisStatus = document.getElementById('diagnosis-photo-status');
+  if (diagnosisStatus) {
+    diagnosisStatus.textContent =
+      plant.photo && plant.photo.startsWith('data:image/')
+        ? 'Se utilizará la foto guardada en la ficha; puedes elegir otra.'
+        : 'Todavía no hay foto guardada. Elige o haz una foto.';
+  }
 
-      const diagnosisStatus = document.getElementById('diagnosis-photo-status');
-      if (diagnosisStatus) {
-        diagnosisStatus.textContent =
-          plant.photo && plant.photo.startsWith('data:image/')
-            ? 'Se utilizará la foto guardada en la ficha; puedes elegir otra.'
-            : 'Todavía no hay foto guardada. Elige o haz una foto.';
-      }
+  const diagnosisResult = document.getElementById('plant-diagnosis-result');
+  if (diagnosisResult) diagnosisResult.classList.add('hidden');
 
-      const diagnosisResult = document.getElementById('plant-diagnosis-result');
-      if (diagnosisResult) diagnosisResult.classList.add('hidden');
+  const diagnosisInput = document.getElementById('plant-diagnosis-photo');
+  if (diagnosisInput) diagnosisInput.value = '';
 
-      const diagnosisInput = document.getElementById('plant-diagnosis-photo');
-      if (diagnosisInput) diagnosisInput.value = '';
+  const aiButton = document.getElementById('btn-ask-ai-care');
+  if (aiButton) {
+    aiButton.disabled = false;
+    aiButton.innerHTML =
+      '<i class="fa-solid fa-wand-magic-sparkles"></i><span>Actualizar / Consultar con IA</span>';
+  }
 
-      const aiButton = document.getElementById('btn-ask-ai-care');
-      if (aiButton) {
-        aiButton.disabled = false;
-        aiButton.innerHTML =
-          '<i class="fa-solid fa-wand-magic-sparkles"></i><span>Actualizar / Consultar con IA</span>';
-      }
+  // Mostrar contenido provisional para que la ventana nunca quede vacía
+  bodyEl.innerHTML =
+    '<p class="text-sm text-stone-600">Preparando los cuidados de tu planta...</p>';
+
+  badgeEl.textContent = 'Guía botánica';
+
+  // El historial no debe impedir la apertura
+  try {
+    renderPlantActivityHistory(plant);
+  } catch (error) {
+    console.error('Error al mostrar actividad de la planta:', error);
+  }
+
+  // Preparar la guía de cuidados
+  try {
+    const dbMatch = findSpeciesInDB(plant.species || '');
+    const contextHash = getCareContextHash(plant);
+    const cached = !!plant.aiCareGuide;
+
+    const cacheFresh =
+      cached &&
+      plant.aiCareContextHash === contextHash &&
+      Date.now() - (plant.aiCareUpdatedAt || 0) < 30 * 86400000;
+
+    if (cached) {
+      badgeEl.textContent = cacheFresh
+        ? 'Guía personalizada · Guardada'
+        : 'Guía guardada · Pendiente de actualizar';
+
+      bodyEl.innerHTML = renderAICareHTML(plant.aiCareGuide);
+
+      if (!cacheFresh) generateAICareForCurrentPlant(false, true);
+
+    } else if (dbMatch) {
+      badgeEl.textContent = 'Ficha botánica · Personalizando';
+      bodyEl.innerHTML = renderCareCardsHTML(dbMatch);
+      generateAICareForCurrentPlant(false, true);
+
+    } else {
+      badgeEl.textContent = 'Consulta botánica inteligente';
 
       bodyEl.innerHTML =
-        '<p class="text-sm text-stone-600">Preparando los cuidados de tu planta...</p>';
+        '<p class="text-sm text-stone-600">Preparando una guía personalizada para esta planta...</p>';
 
-      badgeEl.textContent = 'Guía botánica';
-
-      try {
-        renderPlantActivityHistory(plant);
-      } catch (error) {
-        console.error('Error al mostrar actividad de la planta:', error);
-      }
-
-      try {
-        const dbMatch = findSpeciesInDB(plant.species || '');
-        const contextHash = getCareContextHash(plant);
-        const cached = !!plant.aiCareGuide;
-
-        const cacheFresh =
-          cached &&
-          plant.aiCareContextHash === contextHash &&
-          Date.now() - (plant.aiCareUpdatedAt || 0) < 30 * 86400000;
-
-        if (cached) {
-          badgeEl.textContent = cacheFresh
-            ? 'Guía personalizada · Guardada'
-            : 'Guía guardada · Pendiente de actualizar';
-
-          bodyEl.innerHTML = renderAICareHTML(plant.aiCareGuide);
-
-          if (!cacheFresh) generateAICareForCurrentPlant(false, true);
-        } else if (dbMatch) {
-          badgeEl.textContent = 'Ficha botánica · Personalizando';
-          bodyEl.innerHTML = renderCareCardsHTML(dbMatch);
-          generateAICareForCurrentPlant(false, true);
-        } else {
-          badgeEl.textContent = 'Consulta botánica inteligente';
-          bodyEl.innerHTML =
-            '<p class="text-sm text-stone-600">Preparando una guía personalizada para esta planta...</p>';
-          generateAICareForCurrentPlant(false, false);
-        }
-      } catch (error) {
-        console.error('Error al preparar los cuidados:', error);
-        bodyEl.innerHTML =
-          '<p class="text-sm text-rose-700">No se han podido preparar los cuidados. Cierra la ventana y vuelve a intentarlo.</p>';
-        badgeEl.textContent = 'Error al cargar la guía';
-      }
+      generateAICareForCurrentPlant(false, false);
     }
+
+  } catch (error) {
+    console.error('Error al preparar los cuidados:', error);
+
+    bodyEl.innerHTML =
+      '<p class="text-sm text-rose-700">No se han podido preparar los cuidados. Cierra la ventana y vuelve a intentarlo.</p>';
+
+    badgeEl.textContent = 'Error al cargar la guía';
+  }
+}
 
     function renderCareCardsHTML(info) {
       return `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div class="bg-amber-50/70 border border-amber-200/70 rounded-2xl p-4">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2 text-amber-800 font-bold text-xs uppercase mb-1">
+            <div class="flex items-center gap-2 text-amber-800 font-bold text-xs uppercase mb-1">
               <i class="fa-solid fa-sun"></i> Luz Ideal
             </div>
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">${escapeHtml(info.light)}</p>
           </div>
 
           <div class="bg-sky-50/70 border border-sky-200/70 rounded-2xl p-4">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2 text-sky-800 font-bold text-xs uppercase mb-1">
+            <div class="flex items-center gap-2 text-sky-800 font-bold text-xs uppercase mb-1">
               <i class="fa-solid fa-droplet"></i> Pauta de Riego
             </div>
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">${escapeHtml(info.watering)}</p>
           </div>
 
           <div class="bg-sage-50 border border-sage-200/80 rounded-2xl p-4">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2 text-sage-800 font-bold text-xs uppercase mb-1">
+            <div class="flex items-center gap-2 text-sage-800 font-bold text-xs uppercase mb-1">
               <i class="fa-solid fa-cloud-rain"></i> Humedad Ambiental
             </div>
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">${escapeHtml(info.humidity)}</p>
           </div>
 
           <div class="bg-cream-100 border border-cream-200 rounded-2xl p-4">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2 text-stone-700 font-bold text-xs uppercase mb-1">
+            <div class="flex items-center gap-2 text-stone-700 font-bold text-xs uppercase mb-1">
               <i class="fa-solid fa-mound"></i> Sustrato y Abono
             </div>
             <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">${escapeHtml(info.substrate)}</p>
           </div>
         </div>
 
-        <div class="bg-terracotta-50 border border-terracotta-100 rounded-2xl p-4 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-start gap-3">
+        <div class="bg-terracotta-50 border border-terracotta-100 rounded-2xl p-4 flex items-start gap-3">
           <i class="fa-solid fa-lightbulb text-terracotta-500 text-base mt-0.5"></i>
           <div>
             <div class="text-xs font-bold text-terracotta-700 uppercase">Consejo Clave del Jardinero</div>
@@ -2973,7 +1937,8 @@
     function getPlantEnvironmentText(plant) {
       const e = plant.environment || {};
       const fields = [
-        ['Iluminación', e.light], ['Horas de luz al día', e.lightHours ? `${e.lightHours} horas` : ''], ['Humedad ambiental', e.humidity], ['Temperatura habitual', e.temperature ? `${e.temperature} °C` : ''],
+        ['Iluminación', e.light], ['Horas de luz al día', e.lightHours ? `${e.lightHours} horas` : ''],
+        ['Humedad ambiental', e.humidity], ['Temperatura habitual', e.temperature ? `${e.temperature} °C` : ''],
         ['Ubicación', e.location], ['Orientación de ventana', e.orientation],
         ['Distancia a ventana', e.windowDistance], ['Tamaño de maceta', e.potSize],
         ['Drenaje', e.drainage], ['Último trasplante', e.lastRepot], ['Tipo de agua', e.waterType],
@@ -2981,7 +1946,7 @@
         ['Abonados y tratamientos', e.treatments], ['Cambios de ubicación y observaciones', e.environmentNotes]
       ];
       const filled = fields.filter(([, value]) => value !== undefined && value !== null && String(value).trim() !== '');
-      return filled.length ? filled.map(([label, value]) => `- ${label}:${value}`).join('\n') : 'No se han indicado todavía condiciones ambientales. No presupongas valores; ofrece recomendaciones generales y señala qué datos ayudarían a afinarlas.';
+      return filled.length ? filled.map(([label, value]) => `- ${label}: ${value}`).join('\n') : 'No se han indicado todavía condiciones ambientales. No presupongas valores; ofrece recomendaciones generales y señala qué datos ayudarían a afinarlas.';
     }
 
     function getCareContextHash(plant) {
@@ -3049,17 +2014,7 @@
     }
 
     function closeCareModal() {
-      const modal = document.getElementById('care-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
-');
+      document.getElementById('care-modal').classList.add('hidden');
       activeCarePlant = null;
     }
 
@@ -3071,36 +2026,12 @@
       tabsContainer.innerHTML = GERMINATION_STEPS.map(s => {
         const isActive = s.step === activeSeedStep;
         return `
-          <button onclick="selectSeedStep(${s.step})" class="p-3 rounded-2xl border text-left transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col justify-between gap-1.5 ${
+          <button onclick="selectSeedStep(${s.step})" class="p-3 rounded-2xl border text-left transition flex flex-col justify-between gap-1.5 ${
             isActive
               ? 'bg-sage-600 text-white border-sage-600 shadow-sm'
               : 'bg-cream-50 hover:bg-cream-100 text-stone-700 border-cream-200'
           }">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-between w-full">
+            <div class="flex items-center justify-between w-full">
               <span class="text-[11px] font-bold uppercase tracking-wider ${isActive ? 'text-sage-100' : 'text-sage-600'}">Paso ${s.step}</span>
               <i class="fa-solid ${s.icon} text-sm ${isActive ? 'text-white' : 'text-terracotta-500'}"></i>
             </div>
@@ -3112,40 +2043,8 @@
       const current = GERMINATION_STEPS.find(s => s.step === activeSeedStep);
       const detailContainer = document.getElementById('germination-step-detail');
       detailContainer.innerHTML = `
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col sm:flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--row items-start gap-4">
-          <div class="w-11 h-11 rounded-2xl bg-sage-600 text-white flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center shrink-0 text-lg shadow-sm">
+        <div class="flex flex-col sm:flex-row items-start gap-4">
+          <div class="w-11 h-11 rounded-2xl bg-sage-600 text-white flex items-center justify-center shrink-0 text-lg shadow-sm">
             <i class="fa-solid ${current.icon}"></i>
           </div>
           <div class="space-y-1.5">
@@ -3175,15 +2074,7 @@
         grid.innerHTML = `
           <div class="col-span-full bg-white rounded-3xl p-8 text-center border border-cream-200 space-y-3">
             <p class="text-sm text-stone-600">No tenemos una ficha predefinida para <strong>"${escapeHtml(q)}"</strong>, ¡pero nuestro botánico IA puede generarla al instante!</p>
-            <button onclick="askAIForSeed()" class="px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs font-semibold transition inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2">
+            <button onclick="askAIForSeed()" class="px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs font-semibold transition inline-flex items-center gap-2">
               <i class="fa-solid fa-wand-magic-sparkles"></i>
               <span>Generar guía de siembra para "${escapeHtml(q)}"</span>
             </button>
@@ -3193,59 +2084,19 @@
       }
 
       grid.innerHTML = filtered.map(seed => `
-        <article class="bg-white rounded-3xl border ${seed.featured ? 'border-sage-400 ring-2 ring-sage-100' : 'border-cream-200'} shadow-sm p-5 sm:p-6 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
--col justify-between space-y-4">
+        <article class="bg-white rounded-3xl border ${seed.featured ? 'border-sage-400 ring-2 ring-sage-100' : 'border-cream-200'} shadow-sm p-5 sm:p-6 flex flex-col justify-between space-y-4">
           <div class="space-y-4">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-start justify-between gap-2">
+            <div class="flex items-start justify-between gap-2">
               <div>
                 ${seed.featured ? `
-                  <span class="inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-terracotta-100 text-terracotta-600 mb-1.5">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-terracotta-100 text-terracotta-600 mb-1.5">
                     <i class="fa-solid fa-star"></i> Guía Destacada
                   </span>
                 ` : ''}
                 <h4 class="font-serif text-xl font-bold text-stone-800">${seed.name}</h4>
                 <p class="text-xs italic text-stone-400">${seed.scientific}</p>
               </div>
-              <div class="w-10 h-10 rounded-2xl bg-sage-50 text-sage-600 flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center shrink-0">
+              <div class="w-10 h-10 rounded-2xl bg-sage-50 text-sage-600 flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-seedling text-lg"></i>
               </div>
             </div>
@@ -3284,15 +2135,7 @@
               <strong><i class="fa-solid fa-wand-sparkles text-sage-600 mr-1"></i> Truco pro:</strong> ${seed.proTip}
             </div>
 
-            <button onclick="addSeedToMyGarden('${seed.name}')" class="w-full py-2.5 px-3 rounded-xl bg-cream-100 hover:bg-sage-600 hover:text-white text-stone-700 text-xs font-semibold transition flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-center gap-1.5">
+            <button onclick="addSeedToMyGarden('${seed.name}')" class="w-full py-2.5 px-3 rounded-xl bg-cream-100 hover:bg-sage-600 hover:text-white text-stone-700 text-xs font-semibold transition flex items-center justify-center gap-1.5">
               <i class="fa-solid fa-plus"></i>
               <span>Registrar semillero en "Mis Plantas"</span>
             </button>
@@ -3328,15 +2171,7 @@
 
       resultBox.classList.remove('hidden');
       resultBox.innerHTML = `
-        <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-3 text-sage-800 text-sm">
+        <div class="flex items-center gap-3 text-sage-800 text-sm">
           <i class="fa-solid fa-seedling fa-bounce text-lg text-sage-600"></i>
           <span>Preparando guía detallada para plantar <strong>${escapeHtml(plantQuery)}</strong> desde semilla...</span>
         </div>
@@ -3348,24 +2183,8 @@
       try {
         const htmlContent = await callGeminiTextAPI(userPrompt, systemPrompt);
         resultBox.innerHTML = `
-          <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center justify-between border-b border-sage-200 pb-2.5">
-            <div class="flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-2 text-sage-800 font-serif font-bold text-base">
+          <div class="flex items-center justify-between border-b border-sage-200 pb-2.5">
+            <div class="flex items-center gap-2 text-sage-800 font-serif font-bold text-base">
               <i class="fa-solid fa-wand-magic-sparkles text-terracotta-500"></i>
               <span>Guía de Siembra IA: ${escapeHtml(plantQuery)}</span>
             </div>
@@ -3377,15 +2196,7 @@
             ${htmlContent.replace(/```html|```/g, '')}
           </div>
           <div class="pt-2">
-            <button onclick="addSeedToMyGarden('${escapeHtml(plantQuery).replace(/'/g, "\\'")}')" class="px-4 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-semibold transition inline-flex
-	
-	
-		
-	
-	
-		Activar 3,50% cashback
-	
- items-center gap-1.5">
+            <button onclick="addSeedToMyGarden('${escapeHtml(plantQuery).replace(/'/g, "\\'")}')" class="px-4 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-semibold transition inline-flex items-center gap-1.5">
               <i class="fa-solid fa-plus"></i> Crear registro en "Mis Plantas"
             </button>
           </div>
@@ -3472,4 +2283,3 @@
   </script>
 </body>
 </html>
-```[cite: 1]
