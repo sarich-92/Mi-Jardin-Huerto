@@ -1790,45 +1790,107 @@ function openHistoryModal(plantId) {
       } finally { btn.disabled = false; btn.innerHTML = original; }
     }
 
-    function openCareModal(plantId) {
-      const plant = plants.find(p => p.id === plantId);
-      if (!plant) return;
-      activeCarePlant = plant;
-      currentDiagnosisPhoto = null;
-      const diagnosisStatus = document.getElementById('diagnosis-photo-status');
-      if (diagnosisStatus) diagnosisStatus.textContent = plant.photo && plant.photo.startsWith('data:image/') ? 'Se utilizará la foto guardada en la ficha; puedes elegir otra.' : 'Todavía no hay foto guardada. Elige o haz una foto.';
-      const diagnosisResult = document.getElementById('plant-diagnosis-result');
-      if (diagnosisResult) diagnosisResult.classList.add('hidden');
-      const diagnosisInput = document.getElementById('plant-diagnosis-photo');
-      if (diagnosisInput) diagnosisInput.value = '';
+    
+function openCareModal(plantId) {
+  const plant = plants.find(p => String(p.id) === String(plantId));
+  if (!plant) {
+    console.error('No se encuentra la planta:', plantId);
+    return;
+  }
 
-      document.getElementById('care-modal-title').textContent = `Cuidados para ${plant.nickname}`;
-      document.getElementById('care-modal-subtitle').textContent = `Especie indicada: ${plant.species}`;
+  activeCarePlant = plant;
+  currentDiagnosisPhoto = null;
 
-      const dbMatch = findSpeciesInDB(plant.species);
-      const bodyEl = document.getElementById('care-modal-body');
-      const badgeEl = document.getElementById('care-modal-badge');
-      const contextHash = getCareContextHash(plant);
-      const cached = !!plant.aiCareGuide;
-      const cacheFresh = cached && plant.aiCareContextHash === contextHash && Date.now() - (plant.aiCareUpdatedAt || 0) < 30 * 86400000;
+  const modal = document.getElementById('care-modal');
+  const bodyEl = document.getElementById('care-modal-body');
+  const badgeEl = document.getElementById('care-modal-badge');
 
-      document.getElementById('care-modal').classList.remove('hidden');
-      document.getElementById('btn-ask-ai-care').innerHTML = '<i class="fa-solid fa-wand-magic-sparkles"></i><span>Actualizar / Consultar con IA</span>';
+  // Abrir la ventana inmediatamente
+  modal.classList.remove('hidden');
 
-      if (cached) {
-        badgeEl.textContent = cacheFresh ? 'Guía personalizada · Guardada' : 'Guía guardada · Pendiente de actualizar';
-        bodyEl.innerHTML = renderAICareHTML(plant.aiCareGuide);
-        if (!cacheFresh) generateAICareForCurrentPlant(false, true);
-      } else if (dbMatch) {
-        badgeEl.textContent = 'Ficha botánica · Personalizando';
-        bodyEl.innerHTML = renderCareCardsHTML(dbMatch);
-        generateAICareForCurrentPlant(false, true);
-      } else {
-        badgeEl.textContent = 'Consulta botánica inteligente';
-        bodyEl.innerHTML = `<div class="bg-cream-50 rounded-2xl p-5 border border-cream-200 text-center space-y-3"><div class="w-12 h-12 rounded-2xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center mx-auto text-xl"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h4 class="font-serif text-lg font-bold text-stone-800">Preparando guía para ${escapeHtml(plant.species)}</h4><p class="text-xs text-stone-600 max-w-md mx-auto">La guía tendrá en cuenta la luz, humedad, temperatura, ubicación, maceta y demás datos que hayas registrado.</p></div>`;
-        generateAICareForCurrentPlant(false, false);
-      }
+  document.getElementById('care-modal-title').textContent =
+    `Cuidados para ${plant.nickname || plant.species || 'tu planta'}`;
+
+  document.getElementById('care-modal-subtitle').textContent =
+    `Especie indicada: ${plant.species || 'No especificada'}`;
+
+  const diagnosisStatus = document.getElementById('diagnosis-photo-status');
+  if (diagnosisStatus) {
+    diagnosisStatus.textContent =
+      plant.photo && plant.photo.startsWith('data:image/')
+        ? 'Se utilizará la foto guardada en la ficha; puedes elegir otra.'
+        : 'Todavía no hay foto guardada. Elige o haz una foto.';
+  }
+
+  const diagnosisResult = document.getElementById('plant-diagnosis-result');
+  if (diagnosisResult) diagnosisResult.classList.add('hidden');
+
+  const diagnosisInput = document.getElementById('plant-diagnosis-photo');
+  if (diagnosisInput) diagnosisInput.value = '';
+
+  const aiButton = document.getElementById('btn-ask-ai-care');
+  if (aiButton) {
+    aiButton.disabled = false;
+    aiButton.innerHTML =
+      '<i class="fa-solid fa-wand-magic-sparkles"></i><span>Actualizar / Consultar con IA</span>';
+  }
+
+  // Mostrar contenido provisional para que la ventana nunca quede vacía
+  bodyEl.innerHTML =
+    '<p class="text-sm text-stone-600">Preparando los cuidados de tu planta...</p>';
+
+  badgeEl.textContent = 'Guía botánica';
+
+  // El historial no debe impedir la apertura
+  try {
+    renderPlantActivityHistory(plant);
+  } catch (error) {
+    console.error('Error al mostrar actividad de la planta:', error);
+  }
+
+  // Preparar la guía de cuidados
+  try {
+    const dbMatch = findSpeciesInDB(plant.species || '');
+    const contextHash = getCareContextHash(plant);
+    const cached = !!plant.aiCareGuide;
+
+    const cacheFresh =
+      cached &&
+      plant.aiCareContextHash === contextHash &&
+      Date.now() - (plant.aiCareUpdatedAt || 0) < 30 * 86400000;
+
+    if (cached) {
+      badgeEl.textContent = cacheFresh
+        ? 'Guía personalizada · Guardada'
+        : 'Guía guardada · Pendiente de actualizar';
+
+      bodyEl.innerHTML = renderAICareHTML(plant.aiCareGuide);
+
+      if (!cacheFresh) generateAICareForCurrentPlant(false, true);
+
+    } else if (dbMatch) {
+      badgeEl.textContent = 'Ficha botánica · Personalizando';
+      bodyEl.innerHTML = renderCareCardsHTML(dbMatch);
+      generateAICareForCurrentPlant(false, true);
+
+    } else {
+      badgeEl.textContent = 'Consulta botánica inteligente';
+
+      bodyEl.innerHTML =
+        '<p class="text-sm text-stone-600">Preparando una guía personalizada para esta planta...</p>';
+
+      generateAICareForCurrentPlant(false, false);
     }
+
+  } catch (error) {
+    console.error('Error al preparar los cuidados:', error);
+
+    bodyEl.innerHTML =
+      '<p class="text-sm text-rose-700">No se han podido preparar los cuidados. Cierra la ventana y vuelve a intentarlo.</p>';
+
+    badgeEl.textContent = 'Error al cargar la guía';
+  }
+}
 
     function renderCareCardsHTML(info) {
       return `
