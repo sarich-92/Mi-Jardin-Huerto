@@ -371,279 +371,6 @@
           <textarea id="plant-notes" rows="2" placeholder="Ej. Junto a la ventana del salón, pulverizar hojas en verano..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"></textarea>
         </div>
 
-       
-<!-- DATOS DEL ENTORNO DE LA PLANTA -->
-<div class="mt-5 border-t border-cream-200 pt-4 space-y-4">
-  <div>
-    <h3 class="text-sm font-bold text-sage-800">
-      <i class="fa-solid fa-leaf mr-2"></i>Condiciones de cultivo y entorno
-    </h3>
-    <p class="text-xs text-stone-500 mt-1">
-      Datos opcionales para adaptar los cuidados a las condiciones reales de tu planta.
-    </p>
-  </div>
-  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Iluminación</label>
-        <select id="plant-light" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificado</option>
-            <option value="Sol directo">Sol directo</option>
-            <option value="Luz indirecta brillante">Luz indirecta brillante</option>
-            <option value="Luz media">Luz media</option>
-            <option value="Poca luz">Poca luz</option>
-        </select>
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Horas de luz al día</label>
-        <input id="plant-light-hours" type="number" min="0" max="24" placeholder="Ej. 6"
-            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Humedad ambiental</label>
-        <select id="plant-humidity" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificada</option>
-            <option value="Baja">Baja</option>
-            <option value="Media">Media</option>
-            <option value="Alta">Alta</option>
-        </select>
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Temperatura habitual (°C)</label>
-        <input id="plant-temperature" type="number" placeholder="Ej. 22"
-            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Ubicación</label>
-        <select id="plant-location" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificada</option>
-            <option value="Interior">Interior</option>
-            <option value="Exterior">Exterior</option>
-            <option value="Invernadero">Invernadero</option>
-        </select>
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Orientación de ventana</label>
-        <select id="plant-orientation" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificada</option>
-            <option value="Norte">Norte</option>
-            <option value="Sur">Sur</option>
-            <option value="Este">Este</option>
-            <option value="Oeste">Oeste</option>
-        </select>
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Distancia a la ventana</label>
-        <select id="plant-window-distance" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificada</option>
-            <option value="Junto a la ventana">Junto a la ventana</option>
-            <option value="Menos de 1 metro">Menos de 1 metro</option>
-            <option value="Entre 1 y 2 metros">Entre 1 y 2 metros</option>
-            <option value="Más de 2 metros">Más de 2 metros</option>
-        </select>
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Tamaño de maceta</label>
-        <input id="plant-pot-size" type="text" placeholder="Ej. 20 cm de diámetro"
-            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Drenaje de la maceta</label>
-        <select id="plant-drainage" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificado</option>
-            <option value="Sí, tiene agujeros">Sí, tiene agujeros</option>
-            <option value="No tiene agujeros">No tiene agujeros</option>
-        </select>
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Último trasplante</label>
-        <input id="plant-last-repot" type="date"
-            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Tipo de agua</label>
-        <select id="plant-water-type" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificado</option>
-            <option value="Agua del grifo">Agua del grifo</option>
-            <option value="Agua filtrada">Agua filtrada</option>
-            <option value="Agua de lluvia">Agua de lluvia</option>
-        </select>
-    </div>
-
-    <div>
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Estado de la planta</label>
-        <select id="plant-growth-stage" class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-            <option value="">No especificado</option>
-            <option value="Crecimiento">Crecimiento</option>
-            <option value="Floración">Floración</option>
-            <option value="Reposo">Reposo</option>
-        </select>
-    </div>
-
-    <div class="sm:col-span-2">
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Calefacción, aire acondicionado o corrientes</label>
-        <input id="plant-air-exposure" type="text"
-            placeholder="Ej. Cerca de un radiador, aire acondicionado o corrientes de aire"
-            class="w-full p-2 rounded-lg border border-stone-300 text-sm">
-    </div>
-
-    <div class="sm:col-span-2">
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Abonados y tratamientos</label>
-        <textarea id="plant-treatments" rows="2"
-            placeholder="Ej. Abono líquido cada 15 días, tratamiento contra cochinilla..."
-            class="w-full p-2 rounded-lg border border-stone-300 text-sm"></textarea>
-    </div>
-
-    <div class="sm:col-span-2">
-        <label class="block text-xs font-semibold text-stone-700 mb-1">Cambios de ubicación y observaciones</label>
-        <textarea id="plant-environment-notes" rows="2"
-            placeholder="Anota cambios de ubicación u otras condiciones importantes..."
-            class="w-full p-2 rounded-lg border border-stone-300 text-sm"></textarea>
-    </div>
-
-</div>
-
-  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Iluminación</label>
-      <select id="env-light" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No lo sé</option>
-        <option value="Sol directo">Sol directo</option>
-        <option value="Indirecta brillante">Indirecta brillante</option>
-        <option value="Luz media">Luz media</option>
-        <option value="Poca luz">Poca luz</option>
-      </select>
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Horas aproximadas de luz al día</label>
-      <input id="env-light-hours" type="number" min="0" max="24" placeholder="Ej. 6"
-        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Humedad ambiental</label>
-      <select id="env-humidity" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No lo sé</option>
-        <option value="Baja">Baja</option>
-        <option value="Media">Media</option>
-        <option value="Alta">Alta</option>
-      </select>
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Temperatura habitual (°C)</label>
-      <input id="env-temperature" type="number" step="0.5" placeholder="Ej. 22"
-        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Ubicación</label>
-      <select id="env-location" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No lo sé</option>
-        <option value="Interior">Interior</option>
-        <option value="Exterior">Exterior</option>
-        <option value="Invernadero">Invernadero</option>
-      </select>
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Orientación de ventana</label>
-      <select id="env-orientation" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No aplicable / No lo sé</option>
-        <option value="Norte">Norte</option>
-        <option value="Sur">Sur</option>
-        <option value="Este">Este</option>
-        <option value="Oeste">Oeste</option>
-      </select>
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Distancia aproximada a la ventana</label>
-      <input id="env-window-distance" type="text" placeholder="Ej. 1 metro"
-        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Exposición ambiental</label>
-      <select id="env-exposure" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No lo sé</option>
-        <option value="Sin exposición especial">Sin exposición especial</option>
-        <option value="Calefacción">Calefacción</option>
-        <option value="Aire acondicionado">Aire acondicionado</option>
-        <option value="Corrientes de aire">Corrientes de aire</option>
-        <option value="Varias de las anteriores">Varias de las anteriores</option>
-      </select>
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Tamaño de maceta</label>
-      <input id="env-pot-size" type="text" placeholder="Ej. 20 cm de diámetro"
-        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Drenaje de la maceta</label>
-      <select id="env-drainage" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No lo sé</option>
-        <option value="Sí, tiene agujeros">Sí, tiene agujeros</option>
-        <option value="No tiene agujeros">No tiene agujeros</option>
-        <option value="Tiene depósito de autorriego">Tiene depósito de autorriego</option>
-      </select>
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Fecha del último trasplante</label>
-      <input id="env-last-repot" type="date"
-        class="w-full rounded-xl border border-cream-300 p-2.5 text-sm">
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Tipo de agua</label>
-      <select id="env-water-type" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No lo sé</option>
-        <option value="Agua del grifo">Agua del grifo</option>
-        <option value="Agua filtrada">Agua filtrada</option>
-        <option value="Agua de lluvia">Agua de lluvia</option>
-        <option value="Agua destilada">Agua destilada</option>
-      </select>
-    </div>
-
-    <div>
-      <label class="block text-xs font-semibold text-stone-600 mb-1">Estado de desarrollo</label>
-      <select id="env-growth-stage" class="w-full rounded-xl border border-cream-300 p-2.5 text-sm bg-white">
-        <option value="">No lo sé</option>
-        <option value="Crecimiento">Crecimiento</option>
-        <option value="Floración">Floración</option>
-        <option value="Reposo">Reposo</option>
-      </select>
-    </div>
-  </div>
-
-  <div>
-    <label class="block text-xs font-semibold text-stone-600 mb-1">Cambios de ubicación</label>
-    <textarea id="env-location-changes" rows="2" placeholder="Ej. En verano la muevo a una zona más fresca..."
-      class="w-full rounded-xl border border-cream-300 p-2.5 text-sm"></textarea>
-  </div>
-
-  <div>
-    <label class="block text-xs font-semibold text-stone-600 mb-1">Abonados y otros tratamientos</label>
-    <textarea id="env-treatments" rows="2" placeholder="Ej. Abono líquido cada 30 días, tratamiento contra cochinilla..."
-      class="w-full rounded-xl border border-cream-300 p-2.5 text-sm"></textarea>
-  </div>
-</div>
-<!-- FIN DATOS DEL ENTORNO -->
-
         <div class="flex items-center justify-end gap-3 pt-3 border-t border-cream-200">
           <button type="button" onclick="closeAddPlantModal()" class="px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 text-sm font-semibold transition">
             Cancelar
@@ -1561,21 +1288,6 @@
       document.getElementById('plant-notes').value = plant.notes || '';
       currentUploadedPhoto = plant.photo || getBotanicalFallbackSVG(plant.species);
       document.getElementById('photo-preview').src = currentUploadedPhoto;
-      // Recuperar los datos del entorno guardados de esta planta
-const env = plant.environment || {};
-
-document.getElementById('plant-light').value = env.light || '';
-document.getElementById('plant-light-hours').value = env.lightHours || '';
-document.getElementById('plant-humidity').value = env.humidity || '';
-document.getElementById('plant-temperature').value = env.temperature || '';
-document.getElementById('plant-location').value = env.location || '';
-document.getElementById('plant-orientation').value = env.orientation || '';
-document.getElementById('plant-window-distance').value = env.windowDistance || '';
-document.getElementById('plant-pot-size').value = env.potSize || '';
-document.getElementById('plant-drainage').value = env.drainage || '';
-document.getElementById('plant-last-repot').value = env.lastRepot || '';
-document.getElementById('plant-water-type').value = env.waterType || '';
-document.getElementById('plant-growth-stage').value = env.growthStage || '';
       onSpeciesInputChange();
       document.getElementById('plant-modal').classList.remove('hidden');
     }
@@ -1635,23 +1347,6 @@ document.getElementById('plant-growth-stage').value = env.growthStage || '';
       const frequency = Math.max(1, parseInt(document.getElementById('plant-frequency').value, 10) || 7);
       const lastWateredDateStr = document.getElementById('plant-last-watered').value;
       const notes = document.getElementById('plant-notes').value.trim();
-      const environment = {
-    light: document.getElementById('plant-light').value,
-    lightHours: document.getElementById('plant-light-hours').value,
-    humidity: document.getElementById('plant-humidity').value,
-    temperature: document.getElementById('plant-temperature').value,
-    location: document.getElementById('plant-location').value,
-    orientation: document.getElementById('plant-orientation').value,
-    windowDistance: document.getElementById('plant-window-distance').value,
-    potSize: document.getElementById('plant-pot-size').value.trim(),
-    drainage: document.getElementById('plant-drainage').value,
-    lastRepot: document.getElementById('plant-last-repot').value,
-    waterType: document.getElementById('plant-water-type').value,
-    growthStage: document.getElementById('plant-growth-stage').value,
-    airExposure: document.getElementById('plant-air-exposure').value.trim(),
-    treatments: document.getElementById('plant-treatments').value.trim(),
-    environmentNotes: document.getElementById('plant-environment-notes').value.trim()
-};
 
       if (!nickname || !species) return;
 
@@ -1662,7 +1357,6 @@ document.getElementById('plant-growth-stage').value = env.growthStage || '';
           plants[idx].species = species;
           plants[idx].frequency = frequency;
           plants[idx].notes = notes;
-          plants[idx].environment = environment;
           plants[idx].photo = currentUploadedPhoto;
 
           if (lastWateredDateStr) {
@@ -1687,7 +1381,6 @@ document.getElementById('plant-growth-stage').value = env.growthStage || '';
           frequency,
           photo: currentUploadedPhoto || getBotanicalFallbackSVG(species),
           notes,
-          environment,
           wateringHistory: initialHistory
         };
         plants.unshift(newPlant);
@@ -1836,17 +1529,10 @@ document.getElementById('plant-growth-stage').value = env.growthStage || '';
       result.classList.remove('hidden');
       result.innerHTML = '<div class="flex items-center gap-2 text-sage-700"><i class="fa-solid fa-leaf fa-bounce"></i> Analizando la imagen...</div>';
       try {
-        const answer = await callPlantAI({
-    type: 'plant_diagnosis',
-    imageData: photo,
-    plant: {
-        nickname: activeCarePlant.nickname || '',
-        species: activeCarePlant.species || '',
-        notes: activeCarePlant.notes || '',
-        wateringFrequencyDays: activeCarePlant.frequency || null,
-        environment: activeCarePlant.environment || {}
-    }
-});
+        const answer = await callPlantAI({ type: 'plant_diagnosis', imageData: photo, plant: {
+          nickname: activeCarePlant.nickname || '', species: activeCarePlant.species || '',
+          notes: activeCarePlant.notes || '', wateringFrequencyDays: activeCarePlant.frequency || null
+        }});
         result.innerHTML = `<div class="font-semibold text-sage-800 mb-2"><i class="fa-solid fa-stethoscope mr-1"></i> Resultado del análisis</div><div class="whitespace-pre-wrap">${escapeHtml(answer)}</div><p class="mt-3 pt-3 border-t border-sage-100 text-[11px] text-stone-500">Evaluación orientativa basada en lo visible en la foto; no sustituye una revisión presencial.</p>`;
       } catch (err) {
         result.innerHTML = `<div class="text-rose-700 font-semibold mb-1">No se ha podido completar el análisis</div><p>${escapeHtml(err.message || 'Error desconocido')}</p>`;
