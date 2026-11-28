@@ -1379,7 +1379,7 @@ img {
     // Confirmación inline segura sin usar confirm()
     let pendingDeleteId = null;
     function requestDeletePlant(plantId) {
-      const plant = plants.find(p => p.id === plantId);
+      const plant = plants.find(p => String(p.id) === String(plantId));
       if (!plant) return;
 
       if (pendingDeleteId === plantId) {
@@ -1626,7 +1626,7 @@ document.getElementById('plant-environment-notes').value = env.environmentNotes 
     // =========================================================================
     
 function openHistoryModal(plantId) {
-  const plant = plants.find(p => p.id === plantId);
+  const plant = plants.find(p => String(p.id) === String(plantId));
   if (!plant) return;
 
   activeHistoryPlantId = plantId;
@@ -1662,7 +1662,7 @@ function openHistoryModal(plantId) {
     }
 
     function renderHistoryList() {
-      const plant = plants.find(p => p.id === activeHistoryPlantId);
+      const plant = plants.find(p => String(p.id) === String(activeHistoryPlantId));
       const listEl = document.getElementById('history-list');
       if (!plant) return;
 
